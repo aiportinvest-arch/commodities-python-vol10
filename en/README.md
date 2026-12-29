@@ -1,4 +1,4 @@
-# Code for *Commodities: Measure Only What the Evidence Shows* (Python, 10)
+# Code for *Commodities: Measure Only What the Evidence Shows* (Python, 9)
 
 Author: Jason Lee. The experiment scripts and their saved output, one folder per chapter.
 

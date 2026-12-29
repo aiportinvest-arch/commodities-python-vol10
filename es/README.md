@@ -1,4 +1,4 @@
-# Código de *Materias primas: mida solo lo que muestra la evidencia* (Python, 10)
+# Código de *Materias primas: mida solo lo que muestra la evidencia* (Python, 9)
 
 Autor: Jason Lee. Los scripts de experimentos y su salida guardada, una carpeta por capítulo.
 
