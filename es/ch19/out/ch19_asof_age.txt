@@ -1,0 +1,18 @@
+grupo        calend.  al         ser. libro revis. estado
+cm_etf       trading  2026-11-12   40     4     39  revisar
+cm_metal     trading  2026-11-11   19     5     40  revisar
+cm_energy    trading  2026-11-11   13     5     40  revisar
+cm_grain     trading  2026-11-12    3     4     39  revisar
+cm_fx        trading  2026-11-12   13     4     39  revisar
+cm_fx_us     weekly   2026-11-06   19    10     45  revisar
+cm_energy_us trading  2026-11-11    7     5     40  revisar
+cm_grain_us  monthly  2026-09-30    7    47     82  revisar
+cm_metal_us  monthly  2026-10-31    7    16     51  ok
+
+data_asof del manifiesto es solo DATASETS[0]: cm_etf 2026-11-12
+Conjunto más antiguo: cm_grain_us 2026-09-30 (43 días antes del valor del manifiesto)
+
+Pantalla de investigación preregistrada (prereg.json)
+  cm_etf: al 2026-11-12 < registro 2026-11-15 -> True, fuera de muestra 0, necesita 504
+  cm_grain_us: al 2026-09-30 < registro 2026-11-15 -> True, fuera de muestra 0, necesita 24
+  Los 24 meses en vivo se completan el: 2028-11-15 (731 días; los datos diarios exigen además 504 sesiones)

@@ -1,0 +1,23 @@
+[Contenidos] vol365 = 252 días (diario), 36 meses (mensual)
+Casilla   N  Inicio     Rango de volatilidad Rango de caída máx.
+Metales    7  1990        13.9% ~  34.6%   -39.3% ~ -84.1%
+Energía    7  2006        57.0% ~ 202.0%   -85.4% ~ -94.9%
+Granos    7  1990        11.2% ~  23.1%   -51.3% ~ -67.2%
+Dólar   19  1971~2006    0.6% ~  13.7%   -11.4% ~ -83.1%
+
+[Tope = límite / caída] límite 3%, entre cuatro 0.75%
+Oro        caída -39.3%  tope  7.6%  dividido 1.9%
+WTI        caída -93.9%  tope  3.2%  dividido 0.8%
+Maíz       caída -65.7%  tope  4.6%  dividido 1.1%
+USD amplio caída -19.4%  tope 15.5%  dividido 3.9%
+Suma                    tope 30.9%  dividido 7.7%
+
+[Ficha] cartera $200,000, límite 3% = $6,000
+Solo oro      peor caída Gold -39.3% -> tope 7.6% = $15,275
+Oro+plata     peor caída Silver -67.0% -> tope 4.5% = $8,958
+Siete metales peor caída Nickel -84.1% -> tope 3.6% = $7,134
+
+[Pérdida de la cartera si una casilla de 5% sufre su caída máxima]
+Gold    5% x 39.3% = 1.96%
+Silver  5% x 67.0% = 3.35%
+Nickel  5% x 84.1% = 4.21%

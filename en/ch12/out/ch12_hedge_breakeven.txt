@@ -1,0 +1,23 @@
+[assumed] KRW 10,000,000, 5 years, local 7%/yr, hedge cost 0.5%/yr, start rate 1350
+break-even rate 1,319 (-2.3% from start)
+
+end rate change  unhedged end      hedged end        difference
+ -20% ( 1080)     11,220,414     13,700,867    -2,480,453
+ -10% ( 1215)     12,622,966     13,700,867    -1,077,901
+  +0% ( 1350)     14,025,517     13,700,867      +324,651
+ +10% ( 1485)     15,428,069     13,700,867    +1,727,202
+ +20% ( 1620)     16,830,621     13,700,867    +3,129,754
+
+[synthetic 240 months] gold vol 15%, won/dollar 10%, hedge cost 1% a year
+corr      unhedged vol  hedged vol  unhedged-hedged
+       -0.6         11.7%        13.5%       -1.8 pt
+       -0.3         14.7%        13.9%       +0.8 pt
+       +0.0         18.6%        14.9%       +3.8 pt
+       +0.3         18.6%        13.7%       +4.9 pt
+
+theory: unhedged var ~ gold var + FX var + 2 x corr x both vols
+corr -0.6: unhedged 12.0%, hedged 15.0%
+corr -0.3: unhedged 15.3%, hedged 15.0%
+corr +0.0: unhedged 18.0%, hedged 15.0%
+corr +0.3: unhedged 20.4%, hedged 15.0%
+unhedged is quieter when corr < -(FX vol)/(2 x gold vol) = -0.33

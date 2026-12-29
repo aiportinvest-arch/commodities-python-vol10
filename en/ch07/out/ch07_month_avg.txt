@@ -1,0 +1,6 @@
+series    dailyMDD  mthly-MDD  daily-vol  mthly-vol  under(months)
+Gold syn  -45.9%    -42.4%    16.0%      13.6%  144
+Silv syn  -84.1%    -82.3%    27.8%      22.3%  169
+
+monthly-average return corr (gold, silver): 0.79
+rise needed to recover: -21% -> +27%, -39% -> +64%, -67% -> +203%, -84% -> +525%

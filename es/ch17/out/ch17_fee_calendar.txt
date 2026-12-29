@@ -1,0 +1,39 @@
+[1] Parte del fondo que quita una comisión anual (supuestas, sin rendimientos)
+com./año  quita, 5 años  quita, 10 años   10 x com.
+   0.10%         99.50%          99.00%       1.00%
+   0.25%         98.76%          97.53%       2.50%
+   0.50%         97.52%          95.11%       5.00%
+   1.00%         95.10%          90.44%      10.00%
+
+[2] La cartera siente la comisión según la casilla (supuesto 0.50% al año)
+  casilla   5% -> 0.025% al año en la cartera
+  casilla  10% -> 0.050% al año en la cartera
+  casilla  20% -> 0.100% al año en la cartera
+
+[3] Costo de rotación: peso cambia 0.10 al día, 0.05% por lado
+  0.10 x 0.05% x 252 = 1.26% al año
+  mismo costo por un cambio = 0.0050% del capital
+
+[4] Días de revisión trimestral fijados (primer día hábil tras el trimestre)
+  2027-04-01 (jue)
+  2027-07-01 (jue)
+  2027-10-01 (vie)
+  2028-01-03 (lun)
+
+[5] Un registro de seis pasos (los blancos se llenan con las pantallas)
+{
+ "date": "2027-04-01",
+ "asof": "",
+ "slot": "oro (supuesto)",
+ "cap": "7.7%",
+ "steps": {
+  "1 estimar volatilidad (volcone)": "",
+  "2 fijar el peso (voltarget)": "",
+  "3 contar el costo (lab)": "",
+  "4 rebalancear por regla (rebalance)": "",
+  "5 revisar el riesgo (drawdown)": "",
+  "6 registrar (nota)": ""
+ },
+ "rule_change": "none"
+}
+  6 campos, guardados en una línea: 321 caracteres

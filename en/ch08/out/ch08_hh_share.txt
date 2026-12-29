@@ -1,0 +1,19 @@
+Henry Hub 252-day window: 2025-11-10 ~ 2026-11-11
+252-day vol 202.0% (site 202.0%)
+
+top five days by share  daily simple ret  share  cumul
+  2026-01-23          +264.8%   41.3%  41.3%
+  2026-01-28           -45.7%    9.1%  50.4%
+  2026-01-22           +69.8%    6.9%  57.3%
+  2026-02-04           +67.4%    6.6%  63.9%
+  2026-02-02           -38.7%    5.9%  69.8%
+252-day vol without top 1: 154.8%
+252-day vol without top 3: 132.5%
+252-day vol without top 5: 111.9%
+21-day vol: 87.0% (site 87.0%)
+63-day vol: 62.8% (site 62.8%)
+worst day 2024-01-16 in window: no
+
+month-end log-return correlation, full history (WTI row)
+  Brent=0.91  HenryHub=0.07  GulfGasoline=0.79  NYHDiesel=0.78  GulfJet=0.84  Propane=0.57
+diesel-jet 0.92, natural gas average 0.08

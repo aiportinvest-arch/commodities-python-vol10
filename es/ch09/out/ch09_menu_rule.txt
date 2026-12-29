@@ -1,0 +1,28 @@
+== cm_fx: 19 pantallas, menú US propio: no
+  a overview, nacional: -
+  a overview, internacional: -
+== cm_energy: 19 pantallas, menú US propio: no
+  a overview, nacional: -
+  a overview, internacional: -
+== cm_grain: 11 pantallas, menú US propio: sí
+  a overview, nacional: ['food']
+  a overview, internacional: ['voltarget', 'regimeview']
+  pages de _us.json que sets.py no usa: - (pages 10)
+  nota (traducida): datos mensuales de NASS
+== cm_metal: 19 pantallas, menú US propio: sí
+  a overview, nacional: -
+  a overview, internacional: ['replay', 'lab', 'volcone', 'timemachine', 'voltarget', 'regimeview', 'corrlab', 'frontier', 'race', 'bubble', 'portfolio']
+  pages de _us.json que sets.py no usa: - (pages 13)
+  nota (traducida): datos mensuales del Banco Mundial
+
+resultado por dirección (grains)
+  grains/risk.html  nacional: sin cambio
+  grains/risk.html  intern.: sin cambio
+  grains/voltarget.html  nacional: sin cambio
+  grains/voltarget.html  intern.: pasa a overview.html
+  grains/volcone.html  nacional: sin archivo de pantalla
+  grains/volcone.html  intern.: sin archivo de pantalla
+  grains/food.html  nacional: pasa a overview.html
+  grains/food.html  intern.: sin cambio
+  grains/regimeview.html  nacional: sin cambio
+  grains/regimeview.html  intern.: pasa a overview.html

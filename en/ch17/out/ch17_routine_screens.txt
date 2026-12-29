@@ -1,0 +1,18 @@
+securities edition screens: 26 | fee, hedge, tax among them: ['etfcost', 'fxhedge', 'tax']
+
+dataset        1vc  2vt 3lab  4rb  5dd  5tl  5cr  empty group
+cm_etf           O    O    O    O    O    O    O  -
+cm_metal         O    O    O    -    O    O    O  -
+cm_energy        O    O    O    -    O    O    O  -
+cm_grain         -    O    -    -    O    O    O  -
+cm_fx            O    O    O    -    O    O    O  -
+cm_fx_us         O    O    O    -    O    O    O  -
+cm_energy_us     O    O    O    -    O    O    O  -
+cm_grain_us      -    -    -    -    O    O    O  plan
+cm_metal_us      -    -    -    -    O    O    O  plan
+
+cm_grain: built but not in menu ['food'], fee/tax screens []
+cm_grain_us: built but not in menu ['voltarget'], fee/tax screens []
+cm_metal_us: built but not in menu ['replay', 'lab', 'volcone', 'timemachine', 'voltarget'], fee/tax screens []
+fee, hedge and tax screens in the 9 commodity menus: 0
+international grain menu has a note: True | characters: 67

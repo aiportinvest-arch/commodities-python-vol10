@@ -1,0 +1,26 @@
+josa() = make_cm_i18n.py lines 94-101
+
+[1] Partícula pegada al titular del resumen (home.concl), por grupo
+  cm_etf        texto del sitio neun  recalculado neun
+  cm_metal      texto del sitio eun   recalculado eun
+  cm_energy     texto del sitio neun  recalculado neun
+  cm_grain      texto del sitio neun  recalculado neun
+  cm_fx         texto del sitio neun  recalculado neun
+  cm_fx_us      texto del sitio neun  recalculado neun
+  cm_energy_us  texto del sitio neun  recalculado neun
+  cm_grain_us   texto del sitio eun   recalculado eun
+  cm_metal_us   texto del sitio eun   recalculado eun
+  coinciden 9/9
+
+[2] La misma función con nombres de series (nombres cortos en inglés)
+  18 de 88 nombres reciben 'eun':
+    Aluminum, BRL, CORN, Copper, DIESEL, EUR
+    GOLD100, HANAROGlobCarbon, INR, MXN, MYR, NYHDiesel
+    Nickel, Platinum, SOLGlobCarbon, SORGHUM, Silver, ZAR
+  nombres terminados en -er, leídos sin consonante final: ['Copper', 'Silver']
+
+[3] El texto de la máquina del tiempo (tm.short) no necesita partícula
+  cm_etf: la lista de nombres va seguida de un punto: True
+  cm_metal_us: la lista de nombres va seguida de un punto: True
+  Texto en inglés: {list} has a short history after listing, so this run co
+    vers only {n} trading days; start dates earlier than the listing are not available.

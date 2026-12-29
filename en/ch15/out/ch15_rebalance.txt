@@ -1,0 +1,16 @@
+basket KODEXGoldF 40%, KODEXWTI 30%, KODEXGrains3F 30%
+window 2020-02 to 2026-10 (81 mo), 10bp
+rule      end value  growth/yr   max DD  turnover/yr  trades
+none         1.588     7.09%   -25.1%      0.0%      0
+monthly      1.980    10.65%   -33.4%     30.2%     81
+quarterly    2.327    13.33%   -25.1%     21.5%     27
+annual       2.038    11.13%   -25.1%      8.6%      6
+band         2.092    11.56%   -32.0%     13.7%      8
+
+Changing the band width (10bp one way)
++/- 2pt  end value 1.999  trades  43  turnover/yr 25.5%
++/- 5pt  end value 2.053  trades  17  turnover/yr 19.1%
++/-10pt  end value 2.092  trades   8  turnover/yr 13.7%
++/-20pt  end value 2.431  trades   2  turnover/yr 6.4%
+
+largest end-value gap with engine.js run by node: 1.8e-15

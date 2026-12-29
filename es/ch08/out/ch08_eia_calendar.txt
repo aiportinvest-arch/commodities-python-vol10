@@ -1,0 +1,32 @@
+días quitados (valor <= 0): {'WTI': ['2020-04-20']}
+calendario común: 5246 días (fechas con dato en 4+ series)
+
+serie      filas fuente  filas cal.
+WTI              5241     5246
+Brent            5278     5246
+HenryHub         5264     5246
+GulfGasoline     5242     5246
+NYHDiesel        5134     5134
+GulfJet          5245     5246
+Propane          5237     5246
+
+WTI, rendimiento simple diario, mediados de abril de 2020
+  2020-04-15    -0.9%
+  2020-04-16    -0.7%
+  2020-04-17    -7.6%
+  2020-04-20    +0.0%
+  2020-04-21   -51.3%
+  2020-04-22   +53.1%
+  2020-04-23   +10.4%
+
+serie          vol21  vol63  vol252  sitio252  peor día
+WTI           61.9%  61.6%   60.2%     60.2%  -51.3% 2020-04-21 igual
+Brent         84.2%  75.9%   67.6%     67.6%  -47.5% 2020-04-21 igual
+HenryHub      87.0%  62.8%  202.0%    202.0%  -75.4% 2024-01-16 igual
+GulfGasoline  65.0%  57.6%   57.0%     57.0%  -33.7% 2020-03-23 igual
+NYHDiesel     53.8%  51.9%   57.1%     57.1%  -19.6% 2022-03-09 igual
+GulfJet       57.0%  53.6%   65.5%     65.5%  -24.5% 2020-04-21 igual
+Propane      148.9%  91.4%   67.3%     67.3%  -21.5% 2026-10-29 igual
+
+WTI, curtosis en exceso: 56.9 (sitio 56.9)
+sin solo el 2020-04-21: 44.6

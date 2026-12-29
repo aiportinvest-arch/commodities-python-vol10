@@ -1,0 +1,14 @@
+[1] Registry hash (first 16 characters)
+  04bb9721e2b3ac15  same content=True   original registry (target 0.09)
+  6f19aa960387ab9a  same content=False  target changed to 0.10
+  3430039f985f5e7d  same content=True   key order changed
+  d669afe4951ea1ef  same content=True   line endings CRLF
+[2] Evaluation status (as of 2026-12-11 )
+  daily data:   obs 20 / needed 504 -> evaluation pending
+  monthly data: obs 0 / needed 24 -> evaluation pending
+  daily data needs 484 more weekdays to become 'due'
+[3] studies  1, chance at least one passes by luck 0.050
+[3] studies  3, chance at least one passes by luck 0.143
+[3] studies  9, chance at least one passes by luck 0.370
+[3] studies 27, chance at least one passes by luck 0.750
+[4] No-price check: ['bad.json:close', 'lab.json:WTI: first value 97.0 is not 100']

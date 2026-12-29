@@ -1,0 +1,25 @@
+Tramo más largo (pico → fondo), meses (años), recuperado, pérdida por $10,000
+Gold      -39.3% | 1990-02→1999-07 -38.6% | 176(14.7) sí | 3,860
+Silver    -67.0% | 2011-04→2015-12 -67.0% | 173(14.4) sí | 6,700
+Platinum  -63.3% | 2008-05→2020-04 -63.3% | 212(17.7) sí | 6,330
+Copper    -64.6% | 2011-02→2016-01 -54.7% | 123(10.2) sí | 5,470
+Aluminum  -56.7% | 1990-09→1993-11 -49.7% | 183(15.2) sí | 4,970
+Nickel    -84.1% | 2007-05→2016-02 -84.1% | 233(19.4) no | 8,410
+Zinc      -75.0% | 2006-12→2008-12 -75.0% | 238(19.8) no | 7,500
+CORN      -65.7% | 2012-08→2020-08 -59.1% | 169(14.1) no | 5,910
+SOYBEANS  -51.3% | 2012-08→2019-05 -50.5% | 118( 9.8) sí | 5,050
+WHEAT     -66.9% | 2008-03→2016-09 -66.9% | 170(14.2) sí | 6,690
+OATS      -62.5% | 1996-05→2000-08 -62.5% | 132(11.0) sí | 6,250
+BARLEY    -52.1% | 1996-06→1999-06 -52.1% | 134(11.2) sí | 5,210
+SORGHUM   -67.2% | 1996-05→1999-10 -67.2% | 141(11.8) sí | 6,720
+RICE      -63.0% | 2008-11→2017-02 -49.0% | 169(14.1) sí | 4,900
+
+Supuesto: casilla 3% de $500,000 ($15,000), retiros de $20,000 al año
+Gold   caída -39.3%  pérd. $ 5,892   29% de un año de retiros
+Copper caída -64.6%  pérd. $ 9,694   48% de un año de retiros
+CORN   caída -65.7%  pérd. $ 9,854   49% de un año de retiros
+WTI    caída -93.9%  pérd. $14,080   70% de un año de retiros
+BROAD  caída -19.4%  pérd. $ 2,908   15% de un año de retiros
+
+Supuesto: $400,000, límite de pérdida 3% ($12,000), casilla de oro
+tope oro 7.6% = $30,550, pérdida si se repite el récord $12,000

@@ -1,0 +1,29 @@
+observations: [442] months (seven metals)
+
+metal    peak~trough      depth  peak-recovery(months)  matches site
+Gold     2011-09~2015-12 -39.3%           106  yes
+Gold     1990-02~1999-07 -38.6%           176  yes
+Gold     2008-03~2008-11 -21.4%            18  yes
+Silver   2011-04~2015-12 -67.0%           173  yes
+Silver   2008-03~2008-11 -48.7%            30  yes
+Silver   1998-02~2001-11 -39.7%            73  yes
+Platinum 2008-05~2020-04 -63.3%           212  yes
+Platinum 1990-02~1992-01 -33.9%           120  yes
+Platinum 2026-01~2026-10 -33.4%      so far 9  yes
+Copper   2008-04~2008-12 -64.6%            32  yes
+Copper   1995-07~2001-10 -55.2%           112  yes
+Copper   2011-02~2016-01 -54.7%           123  yes
+Aluminum 2008-07~2009-02 -56.7%           163  yes
+Aluminum 1990-09~1993-11 -49.7%           183  yes
+Aluminum 2022-03~2023-08 -38.9%            49  yes
+Nickel   2007-05~2016-02 -84.1%    so far 233  yes
+Nickel   1990-08~1998-10 -64.7%           158  yes
+Nickel   2005-05~2005-11 -28.4%            11  yes
+Zinc     2006-12~2008-12 -75.0%    so far 238  yes
+Zinc     1990-05~2002-08 -57.9%           187  yes
+Zinc     2006-05~2006-06  -9.5%             5  yes
+
+gold vs latest peak: -18.2% | last observation: 2026-10
+
+full-history monthly log-return correlation (gold row): Silver=0.69 Platinum=0.55 Copper=0.28 Aluminum=0.23 Nickel=0.27 Zinc=0.21
+copper-aluminum: 0.64 copper-zinc: 0.63

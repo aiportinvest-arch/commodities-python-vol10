@@ -1,0 +1,20 @@
+día    simple orig.  invertido    log orig.    log inv.
+ 1      +1.82%        -1.79%    +0.0180     -0.0180
+ 2      -3.57%        +3.70%    -0.0364     +0.0364
+ 3      -2.78%        +2.86%    -0.0282     +0.0282
+El rend. log mantiene su tamaño y cambia de signo. El simple cambia de tamaño.
+
+caída dólar  alza del otro lado
+    -10.0%            +11%
+    -19.4%            +24%
+    -48.3%            +93%
+    -53.9%           +117%
+    -78.9%           +374%
+    -83.1%           +492%
+subir 10% y luego bajar 10%: 0.99 veces
+
+volatilidad de 8 pares: mín 9.5%, mediana 9.6%, máx 9.9%
+volatilidad de la canasta de pesos iguales: 4.7%
+correlación media entre pares: 0.13
+correlación par-canasta: 0.46 ~ 0.50
+teoría raíz(común^2 + propia^2 / 8) = 4.7%

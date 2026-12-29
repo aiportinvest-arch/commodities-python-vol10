@@ -1,0 +1,9 @@
+Files on the source side: 422 | {'data': 261, 'i18n': 67, 'app': 55, 'app/reel': 34, 'engine': 5}
+Practice: same 421 | changed ['data/cm_etf/risk.json'] | added 0 | removed 0
+
+Build manifest: built_utc 20261119_211535 | data_asof 2026-11-12
+  missing translations 0 | forbidden terms 0 | price-key leaks 0 | files 508
+  byte-identical to source 188 | {'data': 145, 'i18n': 30, 'app/reel': 11, 'engine': 2}
+  same name, different content 20 | {'app/reel': 16, 'app': 4}
+  only in the build 300 | {'es': 92, 'ko': 92, 'etf': 23, 'energy': 19, 'fx': 19}
+  of which differ under data/: 0

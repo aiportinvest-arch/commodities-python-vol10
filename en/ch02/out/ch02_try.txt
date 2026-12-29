@@ -1,0 +1,19 @@
+[1] Two series at different levels and their index (first value = 100)
+  A (high level) first  85,000.00  last 116,044.15  index  136.5
+  B (low level)  first      12.50  last      28.17  index  225.4
+[2] Same path B, same key names, different windows
+        n   vol30   vol90  vol365     mdd  cur_dd   var95  cvar95   worst
+daily    1261   17.3%   23.2%   28.5%  -28.0%  -11.0%   -2.3%   -3.5%   -8.6%
+monthly      61   29.4%   21.0%   25.0%  -21.9%   -6.0%   -8.4%   -9.6%  -10.2%
+[3] B daily data, top 3 drawdown episodes (in trading days)
+  1  depth  -28.0%  to trough  206  to recover      37  under  243
+  2  depth  -22.7%  to trough   99  to recover     146  under  245
+  3  depth  -19.8%  to trough  130  to recover      70  under  200
+[4] Rise needed to win back a fall = 1/(1+depth) - 1
+    -10% -> +     11%
+    -20% -> +     25%
+    -39% -> +     64%
+    -50% -> +    100%
+    -67% -> +    203%
+    -84% -> +    525%
+    -94% -> +   1567%

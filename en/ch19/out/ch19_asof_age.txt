@@ -1,0 +1,18 @@
+group        calendar as of      series  to book  to check  verdict
+cm_etf       trading  2026-11-12   40       4         39  check for update
+cm_metal     trading  2026-11-11   19       5         40  check for update
+cm_energy    trading  2026-11-11   13       5         40  check for update
+cm_grain     trading  2026-11-12    3       4         39  check for update
+cm_fx        trading  2026-11-12   13       4         39  check for update
+cm_fx_us     weekly   2026-11-06   19      10         45  check for update
+cm_energy_us trading  2026-11-11    7       5         40  check for update
+cm_grain_us  monthly  2026-09-30    7      47         82  check for update
+cm_metal_us  monthly  2026-10-31    7      16         51  ok
+
+Build manifest data_asof is DATASETS[0] only: cm_etf 2026-11-12
+Oldest data set: cm_grain_us 2026-09-30 (43 days before the manifest value)
+
+Pre-registered research screen (prereg.json)
+  cm_etf: as of 2026-11-12 < registered 2026-11-15 -> True, out-of-sample 0, needed 504
+  cm_grain_us: as of 2026-09-30 < registered 2026-11-15 -> True, out-of-sample 0, needed 24
+  24 live months are complete on: 2028-11-15 (731 days; daily data also need 504 trading days)

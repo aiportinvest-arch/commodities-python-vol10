@@ -1,0 +1,19 @@
+code    screen key      name (gloss)
+100001  AGoldF          A gold futures (H)
+100002  BGoldF          B gold futures (H)
+100003  AGoldFLev       A gold futures leveraged (synthetic H)
+100004  AGoldFInv       A gold futures inverse 2x (H)
+100005  AGoldFInv005    A gold futures inverse (H)
+100006  CUSDInv2X       C US dollar futures inverse 2x
+100007  CUSDInv         C US dollar futures inverse
+100008  DWTI            D WTI crude futures (H)
+100009  DWTIInv         D WTI crude futures inverse (H)
+
+Table with 'gold futures' first: {'100003': 'AGoldF'}
+
+30-day median value (KRW)  approx. USD     tier
+       2,000,000,000,000   1,538,461,538  A
+         200,000,000,000     153,846,154  B
+          15,000,000,000      11,538,462  C
+          13,000,000,000      10,000,000  C
+           9,000,000,000       6,923,077  D

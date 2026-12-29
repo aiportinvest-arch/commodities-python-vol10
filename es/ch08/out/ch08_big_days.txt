@@ -1,0 +1,20 @@
+ventana (días)  volatilidad anualizada
+       21         60%
+       63        155%
+      252         93%
+
+posición       rend. log día  parte de la varianza de 252 días
+      225        +62.0%            44.6%
+      226        -30.0%            10.8%
+      229        +25.0%             7.1%
+
+vol. de 252 días sin los 3 días grandes: 57%
+parte del día más grande: 44.6%
+el último día grande fue hace 23 días: fuera de 21, dentro de 63
+
+ventana días grandes      vol
+    21                0      60%
+    42                3     187%
+    63                3     155%
+   126                3     119%
+   252                3      93%

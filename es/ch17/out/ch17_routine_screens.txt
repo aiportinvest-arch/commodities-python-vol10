@@ -1,0 +1,18 @@
+pantallas edición de valores: 26 | comisión/cobertura/impuesto: ['etfcost', 'fxhedge', 'tax']
+
+datos          1vc  2vt 3lab  4rb  5dd  5tl  5cr  grupo vacío
+cm_etf           O    O    O    O    O    O    O  -
+cm_metal         O    O    O    -    O    O    O  -
+cm_energy        O    O    O    -    O    O    O  -
+cm_grain         -    O    -    -    O    O    O  -
+cm_fx            O    O    O    -    O    O    O  -
+cm_fx_us         O    O    O    -    O    O    O  -
+cm_energy_us     O    O    O    -    O    O    O  -
+cm_grain_us      -    -    -    -    O    O    O  plan
+cm_metal_us      -    -    -    -    O    O    O  plan
+
+cm_grain: hechas pero fuera del menú ['food'], comisión/impuesto []
+cm_grain_us: hechas pero fuera del menú ['voltarget'], comisión/impuesto []
+cm_metal_us: hechas pero fuera del menú ['replay', 'lab', 'volcone', 'timemachine', 'voltarget'], comisión/impuesto []
+pantallas de comisión, cobertura e impuesto en los 9 menús: 0
+el menú internacional de granos tiene nota: True | letras: 67

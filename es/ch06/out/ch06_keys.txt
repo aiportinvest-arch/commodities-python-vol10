@@ -1,0 +1,19 @@
+código  clave           nombre (glosa)
+100001  AGoldF          A futuros de oro (H)
+100002  BGoldF          B futuros de oro (H)
+100003  AGoldFLev       A futuros de oro apalancado (sintético H)
+100004  AGoldFInv       A futuros de oro inverso 2x (H)
+100005  AGoldFInv005    A futuros de oro inverso (H)
+100006  CUSDInv2X       C futuros del dólar de EE. UU. inverso 2x
+100007  CUSDInv         C futuros del dólar de EE. UU. inverso
+100008  DWTI            D futuros de crudo WTI (H)
+100009  DWTIInv         D futuros de crudo WTI inverso (H)
+
+Tabla con 'futuros de oro' primero: {'100003': 'AGoldF'}
+
+mediana 30 días (KRW)      USD aprox.      nivel
+       2,000,000,000,000   1,538,461,538  A
+         200,000,000,000     153,846,154  B
+          15,000,000,000      11,538,462  C
+          13,000,000,000      10,000,000  C
+           9,000,000,000       6,923,077  D

@@ -1,0 +1,31 @@
+[1] Registros sellados: hash (16), igual al libro, fin de línea, objetivo H1, objetivo/0.6
+  cm_etf        81b8930132a4a0bb igual CRLF  objetivo 0.09  mediana ~0.15  (con LF 9bed6b699275fa46)
+  cm_metal      802c8717091e424c igual CRLF  objetivo 0.07  mediana ~0.12  (con LF 5ca548a1b2c6ab89)
+  cm_metal_us   31fda77ba2a41153 igual LF  objetivo 0.06  mediana ~0.10  (con LF 31fda77ba2a41153)
+  cm_energy     315bba361a55a17e igual CRLF  objetivo 0.24  mediana ~0.40  (con LF 8747e846f42c0f18)
+  cm_energy_us  e78c26a8ac0b3ca5 igual LF  objetivo 0.20  mediana ~0.33  (con LF e78c26a8ac0b3ca5)
+  cm_grain      05ad8e65fe9ec66b igual CRLF  objetivo 0.16  mediana ~0.27  (con LF 301b632cdb31e997)
+  cm_grain_us   b74f05992866cf25 igual LF  objetivo 0.09  mediana ~0.15  (con LF b74f05992866cf25)
+  cm_fx         d3b01d80f2c14ba0 igual CRLF  objetivo 0.05  mediana ~0.08  (con LF 3f9dd2035634f828)
+  cm_fx_us      7fb46e0caa12290f igual CRLF  objetivo 0.03  mediana ~0.05  (con LF 412d8f504d092e1e)
+  estudios 27, al menos uno pasa por azar 0.750
+[2] prereg.json público: ¿su copia del registro es igual al archivo sellado?, estado
+  cm_etf        igual=True  corte 2026-11-12  obs tras registro 0  evaluation pending
+  cm_metal      igual=True  corte 2026-11-11  obs tras registro 0  evaluation pending
+  cm_metal_us   igual=True  corte 2026-10-31  obs tras registro 0  evaluation pending
+  cm_energy     igual=True  corte 2026-11-11  obs tras registro 0  evaluation pending
+  cm_energy_us  igual=True  corte 2026-11-11  obs tras registro 0  evaluation pending
+  cm_grain      igual=True  corte 2026-11-12  obs tras registro 0  evaluation pending
+  cm_grain_us   igual=True  corte 2026-09-30  obs tras registro 0  evaluation pending
+  cm_fx         igual=True  corte 2026-11-12  obs tras registro 0  evaluation pending
+  cm_fx_us      igual=True  corte 2026-11-06  obs tras registro 0  evaluation pending
+[3] Control de no publicar precios (misma lista de claves que build.py)
+  cm_etf        archivos 16  claves prohibidas 0  series índice 20  primero distinto de 100: 0  price_mode=index
+  cm_metal      archivos 16  claves prohibidas 0  series índice 20  primero distinto de 100: 0  price_mode=index
+  cm_metal_us   archivos 16  claves prohibidas 0  series índice 14  primero distinto de 100: 0  price_mode=index
+  cm_energy     archivos 16  claves prohibidas 0  series índice 20  primero distinto de 100: 0  price_mode=index
+  cm_energy_us  archivos 16  claves prohibidas 0  series índice 14  primero distinto de 100: 0  price_mode=index
+  cm_grain      archivos 16  claves prohibidas 0  series índice  6  primero distinto de 100: 0  price_mode=index
+  cm_grain_us   archivos 17  claves prohibidas 0  series índice 14  primero distinto de 100: 0  price_mode=index
+  cm_fx         archivos 16  claves prohibidas 0  series índice 20  primero distinto de 100: 0  price_mode=index
+  cm_fx_us      archivos 16  claves prohibidas 0  series índice 20  primero distinto de 100: 0  price_mode=index

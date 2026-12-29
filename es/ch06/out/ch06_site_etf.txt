@@ -1,0 +1,33 @@
+ETF 40, por grupo: {'Oro': 9, 'Oro+plata': 1, 'Plata': 3, 'Paladio': 2, 'Cobre': 2, 'Crudo': 4, 'Agrícolas': 3, 'Carbono': 4, 'Dólar': 11, 'Yen': 1}
+Por estructura: {'futuros 1x': 18, 'spot/activo': 7, 'call cubierta': 1, 'apalanc. 2x': 4, 'inverso 1x': 7, 'inverso 2x': 3}
+Niveles de liquidez: {'D': 39, 'C': 1}
+Historia de menos de 1,000 días: 7, vol. 252 días sobre 50%: 8, caída máxima peor que -50%: 14
+
+grupo    /estructura   n  vol252  caída máx.  crec. anual
+Oro      /futuros 1x   2 32%~32% -32%~-33% +10.7%~+11.0%
+Oro      /spot/activo  4 29%~31% -34%~-38%  +9.3%~+19.4%
+Oro      /call cubierta 1 29%~29% -35%~-35%   +8.6%~+8.6%
+Oro      /apalanc. 2x  1 63%~63% -58%~-58% +15.4%~+15.4%
+Oro      /inverso 1x   1 31%~31% -69%~-69% -11.6%~-11.6%
+Oro+plata/futuros 1x   1 35%~35% -37%~-37% +10.0%~+10.0%
+Plata    /futuros 1x   1 67%~67% -61%~-61% +11.5%~+11.5%
+Plata    /spot/activo  2       — -48%~-49%             —
+Paladio  /futuros 1x   1 54%~54% -77%~-77% -12.7%~-12.7%
+Paladio  /inverso 1x   1 52%~52% -77%~-77% -10.0%~-10.0%
+Cobre    /futuros 1x   1 27%~27% -37%~-37%   +8.0%~+8.0%
+Cobre    /spot/activo  1 26%~26% -35%~-35% +12.2%~+12.2%
+Crudo    /futuros 1x   2 58%~61% -70%~-86%   +2.8%~+8.5%
+Crudo    /inverso 1x   2 57%~59% -96%~-97% -25.4%~-24.1%
+Agrícolas/futuros 1x   3 17%~20% -36%~-53%   -0.6%~+5.3%
+Carbono  /futuros 1x   4 23%~27% -32%~-50%   +2.8%~+7.0%
+Dólar    /futuros 1x   2 10%~10% -15%~-16%   +3.6%~+4.6%
+Dólar    /inverso 1x   3 10%~21% -18%~-33%   -2.7%~-0.7%
+Dólar    /apalanc. 2x  3 20%~20% -29%~-29%   +6.1%~+6.4%
+Dólar    /inverso 2x   3 19%~20% -61%~-61%   -7.8%~-7.7%
+Yen      /futuros 1x   1   8%~8% -34%~-34%   -4.4%~-4.4%
+
+Crudo inverso: -25.4% al año, 6.86 años compuestos -> 0.13x del inicio
+Crudo inverso: -24.1% al año, 6.86 años compuestos -> 0.15x del inicio
+
+Fondos donde dos días dan más de 50% de la varianza de 252 días
+  Dólar / inverso 1x: vol 20.9%, dos días (2026-03-26, 2026-03-25) 76%, sin ellos 10.3%

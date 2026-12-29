@@ -1,0 +1,39 @@
+[1] Share of fund value an annual fee removes (assumed fees, returns ignored)
+  fee/yr    left, 5 yrs    left, 10 yrs    10 x fee
+   0.10%         99.50%          99.00%       1.00%
+   0.25%         98.76%          97.53%       2.50%
+   0.50%         97.52%          95.11%       5.00%
+   1.00%         95.10%          90.44%      10.00%
+
+[2] The portfolio feels the fee only by the slot's size (0.50% a year assumed)
+  slot   5% -> 0.025% a year on the portfolio
+  slot  10% -> 0.050% a year on the portfolio
+  slot  20% -> 0.100% a year on the portfolio
+
+[3] Turnover cost: weight changes 0.10 a day, 0.05% one way
+  0.10 x 0.05% x 252 = 1.26% a year
+  same cost for one change = 0.0050% of capital
+
+[4] Quarterly check days fixed in advance (first weekday after quarter end)
+  2027-04-01 (Thu)
+  2027-07-01 (Thu)
+  2027-10-01 (Fri)
+  2028-01-03 (Mon)
+
+[5] One six-step record (blanks are filled from the screens that day)
+{
+ "date": "2027-04-01",
+ "asof": "",
+ "slot": "gold (assumed)",
+ "cap": "7.7%",
+ "steps": {
+  "1 estimate volatility (volcone)": "",
+  "2 set the weight (voltarget)": "",
+  "3 count the cost (lab)": "",
+  "4 rebalance by rule (rebalance)": "",
+  "5 check the risk (drawdown)": "",
+  "6 record (note)": ""
+ },
+ "rule_change": "none"
+}
+  6 record fields, stored as one line: 311 characters

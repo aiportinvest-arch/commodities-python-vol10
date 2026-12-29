@@ -1,0 +1,19 @@
+[1] Dos series de niveles distintos y su índice (primer valor = 100)
+  A (nivel alto) primero  85,000.00  último 116,044.15  índice  136.5
+  B (nivel bajo) primero      12.50  último      28.17  índice  225.4
+[2] Misma trayectoria B, mismos nombres de clave, ventanas distintas
+          n   vol30   vol90  vol365     mdd  cur_dd   var95  cvar95   worst
+diario     1261   17.3%   23.2%   28.5%  -28.0%  -11.0%   -2.3%   -3.5%   -8.6%
+mensual      61   29.4%   21.0%   25.0%  -21.9%   -6.0%   -8.4%   -9.6%  -10.2%
+[3] B con datos diarios, 3 mayores episodios de caída (en días de negociación)
+  1  profundidad  -28.0%  al fondo  206  recuperación    37  bajo pico  243
+  2  profundidad  -22.7%  al fondo   99  recuperación   146  bajo pico  245
+  3  profundidad  -19.8%  al fondo  130  recuperación    70  bajo pico  200
+[4] Subida necesaria para recuperar una caída = 1/(1+profundidad) - 1
+    -10% -> +     11%
+    -20% -> +     25%
+    -39% -> +     64%
+    -50% -> +    100%
+    -67% -> +    203%
+    -84% -> +    525%
+    -94% -> +   1567%

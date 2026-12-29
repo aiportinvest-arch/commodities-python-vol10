@@ -1,0 +1,29 @@
+cm_fx_us in generator: 12, in set file: 19
+only in set file: ['BRL', 'INR', 'HKD', 'MYR', 'DKK', 'NZD', 'ZAR']
+only in generator: -
+in both, key or invert differs: -
+
+key   source column prefix  $US mark  invert  match
+BROAD BRD|JRXWTFB_N.B          False   False  yes
+AFE   AFE|JRXWTFN_N.B          False   False  yes
+EME   EME|JRXWTFO_N.B          False   False  yes
+EUR   EUR|RXI$US_N.B.EU         True    True  yes
+JPY   JPY|RXI_N.B.JA           False   False  yes
+GBP   GBP|RXI$US_N.B.UK         True    True  yes
+CAD   CAD|RXI_N.B.CA           False   False  yes
+CNY   CNY|RXI_N.B.CH           False   False  yes
+KRW   KRW|RXI_N.B.KO           False   False  yes
+CHF   CHF|RXI_N.B.SZ           False   False  yes
+MXN   MXN|RXI_N.B.MX           False   False  yes
+AUD   AUD|RXI$US_N.B.AL         True    True  yes
+BRL   BRL|RXI_N.B.BZ           False   False  yes
+INR   INR|RXI_N.B.IN           False   False  yes
+HKD   HKD|RXI_N.B.HK           False   False  yes
+MYR   MYR|RXI_N.B.MA           False   False  yes
+DKK   DKK|RXI_N.B.DN           False   False  yes
+NZD   NZD|RXI$US_N.B.NZ         True    True  yes
+ZAR   ZAL|RXI_N.B.SF           False   False  yes
+symbols with wrong direction: 0
+symbols whose key prefix differs from name: ['ZAR']
+
+columns in the source but unused: ['BRDG', 'MJCG', 'OITG', 'NOK', 'SGD', 'LKR', 'SEK', 'TWD', 'THB', 'VEB']

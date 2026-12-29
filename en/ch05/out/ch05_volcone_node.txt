@@ -1,0 +1,27 @@
+
+[cm_energy_us Propane] observations 504, windows [5, 10, 21, 63, 126, 252]
+  win    5%     50%    95%    now   share below now | vs Python
+    5    10%    32%   102%    80%        88% | same
+   10    16%    37%    98%   215%        99% | same
+   21    22%    42%    96%   149%       100% | same
+   63    28%    50%    71%    91%        99% | same
+  126    40%    54%    62%    74%        99% | same
+  252    47%    52%    55%    67%        98% | same
+
+[cm_energy_us HenryHub] observations 504, windows [5, 10, 21, 63, 126, 252]
+  win    5%     50%    95%    now   share below now | vs Python
+    5    30%    70%   387%    76%        57% | same
+   10    40%    73%   425%    93%        68% | same
+   21    47%    71%   427%    87%        64% | same
+   63    56%    84%   391%    63%        29% | same
+  126    58%   113%   280%    64%        17% | same
+  252   152%   202%   209%   202%        33% | same
+
+[cm_metal_us Gold] observations 120, windows [1, 3, 6, 12, 24, 36]
+  win    5%     50%    95%    now   share below now | vs Python
+    1    NaN    NaN    NaN    NaN         0% | same
+    3     2%     9%    18%    24%        98% | same
+    6     6%    10%    18%    19%        97% | same
+   12     8%    10%    17%    20%        95% | same
+   24     8%    11%    14%    17%        99% | same
+   36     9%    11%    14%    15%        99% | same

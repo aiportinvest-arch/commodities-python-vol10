@@ -1,0 +1,21 @@
+Texto común: faltan 0, unidades repetidas 0, caracteres chinos 0
+9 capas de grupo x 3 idiomas: textos faltantes 0
+
+Tabla de fórmulas de Datos y métodos (diez celdas, data.html línea 17)
+  cm_etf: celdas con redacción diaria (252, sesión, H/L): 4
+  cm_grain_us: celdas con redacción diaria (252, sesión, H/L): 2
+    Range volatility:
+      √( mean( ln(H/L)² ) ÷ (4 ln 2) × 252 )
+    Link to the stock market:
+      correlation = Pearson of daily log returns
+      beta = cov(r, r_market) ÷ var(r_market)
+      rolling 63 trading days
+    celdas de fórmula propias del grupo: 7/10
+  cm_metal_us: celdas con redacción diaria (252, sesión, H/L): 2
+    Range volatility:
+      √( mean( ln(H/L)² ) ÷ (4 ln 2) × 252 )
+    Link to the stock market:
+      correlation = Pearson of daily log returns
+      beta = cov(r, r_market) ÷ var(r_market)
+      rolling 63 trading days
+    celdas de fórmula propias del grupo: 7/10

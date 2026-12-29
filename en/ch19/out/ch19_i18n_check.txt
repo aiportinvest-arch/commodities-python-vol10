@@ -1,0 +1,21 @@
+Common text: missing 0, doubled units 0, Chinese characters 0
+9 group overlays x 3 languages: missing translations 0
+
+Formula table on Data & methods (ten cells, data.html line 17), per group
+  cm_etf: cells with daily-data wording (252, trading day, H/L): 4
+  cm_grain_us: cells with daily-data wording (252, trading day, H/L): 2
+    Range volatility:
+      √( mean( ln(H/L)² ) ÷ (4 ln 2) × 252 )
+    Link to the stock market:
+      correlation = Pearson of daily log returns
+      beta = cov(r, r_market) ÷ var(r_market)
+      rolling 63 trading days
+    formula cells this group overrides itself: 7/10
+  cm_metal_us: cells with daily-data wording (252, trading day, H/L): 2
+    Range volatility:
+      √( mean( ln(H/L)² ) ÷ (4 ln 2) × 252 )
+    Link to the stock market:
+      correlation = Pearson of daily log returns
+      beta = cov(r, r_market) ÷ var(r_market)
+      rolling 63 trading days
+    formula cells this group overrides itself: 7/10

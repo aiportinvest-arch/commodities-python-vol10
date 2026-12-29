@@ -1,0 +1,17 @@
+data 1990-01~2026-10, 442 months
+series    36m vol     from peak   max dd    | equal to stored?
+Gold           15.2%    -18.2%    -39.3% | same
+Silver         34.6%    -38.1%    -67.0% | same
+Platinum       29.9%    -33.4%    -63.3% | same
+Copper         13.9%      0.0%    -64.6% | same
+Aluminum       16.8%    -16.5%    -56.7% | same
+Nickel         18.4%    -70.4%    -84.1% | same
+Zinc           16.3%    -13.3%    -75.0% | same
+
+Three deepest drawdowns (depth, peak month, recovery month, months under)
+Gold: [(-0.3928, '2011-09', '2020-07', 106), (-0.3861, '1990-02', '2004-10', 176), (-0.2138, '2008-03', '2009-09', 18)]  same as stored
+Copper: [(-0.6463, '2008-04', '2010-12', 32), (-0.5523, '1995-07', '2004-11', 112), (-0.5468, '2011-02', '2021-05', 123)]  same as stored
+Nickel: [(-0.841, '2007-05', 'not yet', 233), (-0.6466, '1990-08', '2003-10', 158), (-0.2844, '2005-05', '2006-04', 11)]  same as stored
+log returns (249 mo): gold-silver 0.77, copper-zinc 0.73, 21-pair mean 0.51
+simple returns (249 mo): gold-silver 0.76, copper-zinc 0.73, 21-pair mean 0.50
+values that differ: 0

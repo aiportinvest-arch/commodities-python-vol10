@@ -1,0 +1,9 @@
+Un ensayo (5 series, 1,500 días, factor común más fuerte en tormentas)
+  calm    sem.  81  corr 0.22
+  normal  sem.  75  corr 0.51
+  stormy  sem.  82  corr 0.64
+  10+ semanas por clase: True  ->  veredicto: éxito
+
+Proporción de éxitos en 100 ensayos (solo cambia la semilla)
+  efecto (0.8 en tormentas)      éxito 100.0%
+  sin efecto (siempre 0.6)       éxito 66.0%

@@ -1,0 +1,35 @@
+[risk] vol 21/63/252 days, max drawdown, annual growth, worst day
+spot 1kg  20.1% 21.8% 28.2%  -37%  17.8% -10.0% (2026-02-02) kurtosis 8.0
+spot 100g 19.1% 21.2% 28.5%  -38%  17.9% -10.0% (2026-02-02) kurtosis 8.3
+hedged A  21.2% 21.9% 31.9%  -32%  11.3% -12.9% (2026-02-02) kurtosis 12.7
+hedged B  21.3% 22.0% 32.2%  -33%  11.1% -13.3% (2026-02-02) kurtosis 13.5
+USD/KRW    8.2%  8.3% 10.5%  -16%   2.1%  -4.3% (2022-11-11) kurtosis 3.8
+
+monthly data: 81 months (2020-02~2026-10)
+
+[by year] spot, fund A, fund B, FX, A+FX, spot-(A+FX)
+2020  +10.8%  +15.3%  +15.2%  -8.9%   +5.1%  +5.7
+2021   +3.9%   -6.1%   -5.6%  +9.4%   +2.7%  +1.1
+2022   +7.8%   -1.6%   -1.4%  +6.4%   +4.6%  +3.2
+2023  +16.1%  +10.6%  +10.2%  +1.9%  +12.7%  +3.5
+2024  +48.1%  +20.6%  +20.8% +14.3%  +37.8% +10.2
+2025  +61.3%  +58.6%  +56.2%  -2.3%  +55.0%  +6.3
+2026  -17.1%  -11.7%  -12.3%  -7.3%  -18.1%  +1.0
+years where spot-fund gap and FX change share a sign: 6/7
+
+[monthly correlation]
+GOLD-GOLD100: +0.98
+KODEXGoldF-TIGERGoldF: +1.00
+GOLD-KODEXGoldF: +0.79
+GOLD-TIGERGoldF: +0.80
+GOLD-USDKRW: +0.19
+KODEXGoldF-USDKRW: -0.34
+spot - fund A monthly gap: mean +0.49%, sd 3.68%, spot ahead in 53% of months
+
+[world and domestic series, same months] annual vol, monthly corr with world
+Gold    13.4% | GOLD             20.6% | corr +0.59 (81 months)
+Gold    13.4% | KODEXGoldF       17.5% | corr +0.73 (81 months)
+Silver  32.9% | KODEXSilverF     40.9% | corr +0.80 (81 months)
+Copper  16.8% | KODEXCopperF     22.6% | corr +0.66 (81 months)
+Copper  16.8% | TIGERCopperSpot  20.3% | corr +0.64 (81 months)
+WTI     54.3% | KODEXWTI         53.7% | corr +0.91 (81 months)

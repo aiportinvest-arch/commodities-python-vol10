@@ -1,0 +1,13 @@
+calendar: monthly | ann: 12 | wins: [1, 3, 6, 12, 24, 36]
+lab range: 2016-11-30 ~ 2026-10-31 (120 months)
+
+asset     screen30  tab6mo   tab12mo   tab36mo   scr-dd(12)  scr-ret(30)
+Gold       15.9%    19.0%    19.7%    15.2%     -18.2%      +76.1%
+Silver     37.1%    36.2%    55.4%    34.6%     -38.1%     +107.3%
+Platinum   32.6%    29.0%    42.1%    29.9%     -33.4%      +72.4%
+Copper     14.2%     8.6%    13.7%    13.9%       0.0%      +53.3%
+Aluminum   16.9%    17.6%    20.6%    16.8%     -16.5%      +22.1%
+Nickel     18.8%    15.2%    23.2%    18.4%     -17.9%      -15.0%
+Zinc       15.8%    14.3%    12.6%    16.3%      -5.0%      +39.7%
+
+table '36-month return' = risk.json ret1y: Gold=+114.2% Silver=+154.5%

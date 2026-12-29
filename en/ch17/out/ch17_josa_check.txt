@@ -1,0 +1,26 @@
+josa() = make_cm_i18n.py lines 94-101
+
+[1] Particle attached to the overview headline (home.concl), by group
+  cm_etf        site text neun  recomputed neun
+  cm_metal      site text eun   recomputed eun
+  cm_energy     site text neun  recomputed neun
+  cm_grain      site text neun  recomputed neun
+  cm_fx         site text neun  recomputed neun
+  cm_fx_us      site text neun  recomputed neun
+  cm_energy_us  site text neun  recomputed neun
+  cm_grain_us   site text eun   recomputed eun
+  cm_metal_us   site text eun   recomputed eun
+  matches 9/9
+
+[2] The same function on series names (English short names)
+  18 of 88 names get 'eun':
+    Aluminum, BRL, CORN, Copper, DIESEL, EUR
+    GOLD100, HANAROGlobCarbon, INR, MXN, MYR, NYHDiesel
+    Nickel, Platinum, SOLGlobCarbon, SORGHUM, Silver, ZAR
+  names among them ending in -er, read aloud without a final consonant: ['Copper', 'Silver']
+
+[3] The time-machine text that lists names (tm.short) needs no particle
+  cm_etf: name list is followed by a period: True
+  cm_metal_us: name list is followed by a period: True
+  English text: {list} has a short history after listing, so this run co
+    vers only {n} trading days; start dates earlier than the listing are not available.

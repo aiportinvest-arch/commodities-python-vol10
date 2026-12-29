@@ -1,0 +1,20 @@
+day    raw simple    inverted      raw log    inv. log
+ 1      +1.82%        -1.79%    +0.0180     -0.0180
+ 2      -3.57%        +3.70%    -0.0364     +0.0364
+ 3      -2.78%        +2.86%    -0.0282     +0.0282
+Log returns keep their size and flip sign. Simple returns change size too.
+
+dollar fall  rise on the other side
+    -10.0%            +11%
+    -19.4%            +24%
+    -48.3%            +93%
+    -53.9%           +117%
+    -78.9%           +374%
+    -83.1%           +492%
+up 10% then down 10%: 0.99 times
+
+volatility of 8 pairs: min 9.5%, median 9.6%, max 9.9%
+equal-weight basket volatility: 4.7%
+average pair correlation: 0.13
+pair vs basket correlation: 0.46 ~ 0.50
+theory sqrt(common^2 + own^2 / 8) = 4.7%

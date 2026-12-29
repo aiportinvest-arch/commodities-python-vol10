@@ -1,0 +1,15 @@
+meses con etiqueta 374 / 420, primera etiqueta 1993-11
+régimen        parte   meses   vol. anual.
+calm_down       20.1%     75         5.9%
+calm_up         25.4%     95         6.0%
+normal_down      3.2%     12        10.1%
+normal_up       24.3%     91         9.0%
+stormy_down     10.7%     40        19.1%
+stormy_up       16.3%     61        18.7%
+
+Meses cuya banda cambia con tercios de toda la historia: 51 (14%)
+
+calendario      ann    rv    mo    ma   ma2 slope  warm
+inicial(365)  365    30    30   200    50    20   220
+trading       252    21    21   200    50    20   220
+monthly        12     6     1    12     3     3    14

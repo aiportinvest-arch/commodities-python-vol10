@@ -1,0 +1,16 @@
+canasta KODEXGoldF 40%, KODEXWTI 30%, KODEXGrains3F 30%
+ventana 2020-02 a 2026-10 (81 m), 10pb
+regla     valor final crec./año  caída m.  rotac./año  operac.
+ninguna      1.588     7.09%   -25.1%      0.0%      0
+mensual      1.980    10.65%   -33.4%     30.2%     81
+trimestral   2.327    13.33%   -25.1%     21.5%     27
+anual        2.038    11.13%   -25.1%      8.6%      6
+banda        2.092    11.56%   -32.0%     13.7%      8
+
+Cambiando el ancho de la banda (10pb por lado)
++/- 2pt  valor final 1.999  operac.  43  rotac./año 25.5%
++/- 5pt  valor final 2.053  operac.  17  rotac./año 19.1%
++/-10pt  valor final 2.092  operac.   8  rotac./año 13.7%
++/-20pt  valor final 2.431  operac.   2  rotac./año 6.4%
+
+mayor diferencia de valor final con engine.js en node: 1.8e-15

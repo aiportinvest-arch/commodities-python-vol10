@@ -1,0 +1,26 @@
+rango 1990-01 ~ 2026-09, 441 meses, min_rows 60
+
+grano     vol-36m  sitio  caída-máx   sitio  hoy desde máximo
+CORN       14.2%    14.2%    -65.7%   -65.7%      -37.0%
+SOYBEANS   11.2%    11.2%    -51.3%   -51.3%      -25.6%
+WHEAT      13.1%    13.1%    -66.9%   -66.9%      -42.2%
+OATS       19.3%    19.3%    -62.5%   -62.5%      -53.1%
+BARLEY     23.1%    23.1%    -52.1%   -52.1%      -27.7%
+SORGHUM    15.4%    15.4%    -67.2%   -67.2%      -38.7%
+RICE       15.3%    15.3%    -63.0%   -63.0%      -42.3%
+
+corr. media de pares, todos los años: 0.23 (21 pares)
+con maíz: SOYBEANS=0.65  WHEAT=0.43  OATS=0.30  BARLEY=0.09  SORGHUM=0.60  RICE=0.16
+ventana 36 meses, fila maíz (sitio m365): 1.00 0.64 0.69 0.33 -0.11 0.44 0.04 -> igual
+ventana 12 meses, fila maíz (sitio m90): 1.00 0.38 0.44 0.35 -0.13 0.16 0.19 -> igual
+
+volatilidad anualizada por década
+grano     1990~99  2000~09  2010~19  2020~26  
+CORN         17.1%    18.9%    16.6%    17.7%
+SOYBEANS     12.9%    19.9%    13.3%    14.7%
+WHEAT        18.8%    19.7%    16.0%    15.4%
+OATS         21.5%    25.1%    24.5%    23.7%
+BARLEY       20.2%    23.9%    15.2%    18.2%
+SORGHUM      20.1%    26.0%    22.0%    22.3%
+RICE         18.5%    15.9%    15.7%    18.3%
+cambios mensuales por periodo: [119, 120, 120, 81]

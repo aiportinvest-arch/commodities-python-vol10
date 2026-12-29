@@ -1,0 +1,29 @@
+cm_fx_us en el generador: 12, en el archivo: 19
+solo en el archivo: ['BRL', 'INR', 'HKD', 'MYR', 'DKK', 'NZD', 'ZAR']
+solo en el generador: -
+en ambos, clave o invert distintos: -
+
+clave columna de origen     marca $US invert  coincide
+BROAD BRD|JRXWTFB_N.B          False   False  sí
+AFE   AFE|JRXWTFN_N.B          False   False  sí
+EME   EME|JRXWTFO_N.B          False   False  sí
+EUR   EUR|RXI$US_N.B.EU         True    True  sí
+JPY   JPY|RXI_N.B.JA           False   False  sí
+GBP   GBP|RXI$US_N.B.UK         True    True  sí
+CAD   CAD|RXI_N.B.CA           False   False  sí
+CNY   CNY|RXI_N.B.CH           False   False  sí
+KRW   KRW|RXI_N.B.KO           False   False  sí
+CHF   CHF|RXI_N.B.SZ           False   False  sí
+MXN   MXN|RXI_N.B.MX           False   False  sí
+AUD   AUD|RXI$US_N.B.AL         True    True  sí
+BRL   BRL|RXI_N.B.BZ           False   False  sí
+INR   INR|RXI_N.B.IN           False   False  sí
+HKD   HKD|RXI_N.B.HK           False   False  sí
+MYR   MYR|RXI_N.B.MA           False   False  sí
+DKK   DKK|RXI_N.B.DN           False   False  sí
+NZD   NZD|RXI$US_N.B.NZ         True    True  sí
+ZAR   ZAL|RXI_N.B.SF           False   False  sí
+símbolos con dirección errónea: 0
+símbolos cuyo prefijo de clave no es su nombre: ['ZAR']
+
+columnas de la fuente sin usar: ['BRDG', 'MJCG', 'OITG', 'NOK', 'SGD', 'LKR', 'SEK', 'TWD', 'THB', 'VEB']

@@ -1,0 +1,34 @@
+group        hash (first 16)  book ref       tgt  window calendar
+cm_etf        81b8930132a4a0bb O  KODEXGoldF    0.09 21d   (none)
+cm_metal      802c8717091e424c O  GOLD          0.07 21d   (none)
+cm_metal_us   31fda77ba2a41153 O  Gold          0.06 6mo   monthly
+cm_energy     315bba361a55a17e O  KODEXWTI      0.24 21d   (none)
+cm_energy_us  e78c26a8ac0b3ca5 O  WTI           0.20 21d   trading
+cm_grain      05ad8e65fe9ec66b O  KODEXGrains3F 0.16 21d   (none)
+cm_grain_us   b74f05992866cf25 O  CORN          0.09 6mo   monthly
+cm_fx         d3b01d80f2c14ba0 O  USDKRW        0.05 21d   (none)
+cm_fx_us      7fb46e0caa12290f O  BROAD         0.03 21d   (none)
+
+group        design from  H3 series  fixed rules
+cm_etf        2020-01-02         10            7
+cm_metal      2020-01-02         10            7
+cm_metal_us   1990-01-31          7            7
+cm_energy     2020-01-02         10            7
+cm_energy_us  2006-01-03          7            8
+cm_grain      2020-01-02          3            7
+cm_grain_us   1990-01-31          7            7
+cm_fx         2020-01-02         10            7
+cm_fx_us      2006-01-02         10            7
+
+Combined sha256 of the first 6 (first 16): c2fbc2a1d49d3556 | as in book
+All 9 combined the same way, first 16: 2fbe9dbf67eecb62
+Studies: 27 | screen copy (prereg.json) equals sealed file: 9/9
+cm_etf: status=evaluation pending, out-of-sample=0, exploratory targets=['t10', 't15']
+    KODEXGoldF t10 strategy dd -18.0% Sharpe 0.23 (2020-02-05~2023-12-28)
+    KODEXGoldF t10 buy_hold dd -24.6% Sharpe 0.35 (2020-02-05~2023-12-28)
+cm_energy_us: status=evaluation pending, out-of-sample=0, exploratory targets=['t10', 't15']
+    WTI t10 strategy dd -39.4% Sharpe 0.12 (2006-02-03~2023-12-29)
+    WTI t10 buy_hold dd -93.9% Sharpe 0.25 (2006-02-03~2023-12-29)
+cm_metal_us: status=evaluation pending, out-of-sample=0, exploratory targets=['t10', 't15']
+    Gold t10 strategy dd -36.5% Sharpe 0.50 (1990-08-31~2023-12-31)
+    Gold t10 buy_hold dd -39.3% Sharpe 0.49 (1990-08-31~2023-12-31)

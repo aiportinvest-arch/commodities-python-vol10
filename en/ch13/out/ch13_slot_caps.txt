@@ -1,0 +1,23 @@
+[Range of slot ingredients] vol365 = 252 days (daily), 36 months (monthly)
+Slot    N  Start        Volatility range   Max drawdown range
+Metals    7  1990        13.9% ~  34.6%   -39.3% ~ -84.1%
+Energy    7  2006        57.0% ~ 202.0%   -85.4% ~ -94.9%
+Grains    7  1990        11.2% ~  23.1%   -51.3% ~ -67.2%
+Dollar   19  1971~2006    0.6% ~  13.7%   -11.4% ~ -83.1%
+
+[Cap = limit / drawdown] limit 3%, split four ways 0.75%
+Gold      max DD -39.3%  cap  7.6%  split 1.9%
+WTI       max DD -93.9%  cap  3.2%  split 0.8%
+Corn      max DD -65.7%  cap  4.6%  split 1.1%
+Broad USD max DD -19.4%  cap 15.5%  split 3.9%
+Sum                           cap 30.9%  split 7.7%
+
+[Record sheet] portfolio $200,000, limit 3% = $6,000
+Gold only    deepest fall Gold -39.3% -> cap 7.6% = $15,275
+Gold+silver  deepest fall Silver -67.0% -> cap 4.5% = $8,958
+Seven metals deepest fall Nickel -84.1% -> cap 3.6% = $7,134
+
+[Portfolio loss if a 5% slot suffers its max drawdown]
+Gold    5% x 39.3% = 1.96%
+Silver  5% x 67.0% = 3.35%
+Nickel  5% x 84.1% = 4.21%

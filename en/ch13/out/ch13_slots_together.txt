@@ -1,0 +1,27 @@
+[Deepest drawdown] peak -> bottom -> recovery
+Gold   -39.3%  2011-09-30 -> 2015-12-31 -> 2020-07-31
+WTI    -93.9%  2008-07-03 -> 2020-04-21 -> None
+CORN   -65.7%  1996-07-31 -> 2000-08-31 -> 2008-02-29
+BROAD  -19.4%  2009-03-03 -> 2011-07-26 -> 2015-03-04
+
+248 common months (2006-02 to 2026-09)
+
+Full limit (3% each): weights Gold 7.6%, WTI 3.2%, CORN 4.6%, BROAD 15.5%
+  assumed worst (all at max drawdown together): -12.00%
+  buy and hold: monthly max drawdown -12.71% (2015-12)
+  restore monthly: monthly max drawdown -5.31% (2015-12)
+
+Split four ways (0.75% each): weights Gold 1.9%, WTI 0.8%, CORN 1.1%, BROAD 3.9%
+  assumed worst (all at max drawdown together): -3.00%
+  buy and hold: monthly max drawdown -3.80% (2015-12)
+  restore monthly: monthly max drawdown -1.35% (2015-12)
+
+[Max drawdown on monthly data] compared with the daily value
+Gold   monthly -39.3%  daily/risk table -39.3%
+WTI    monthly -86.3%  daily/risk table -93.9%
+CORN   monthly -59.1%  daily/risk table -65.7%
+BROAD  monthly -18.4%  daily/risk table -19.4%
+
+[Deep together?] months each series sat below half its max drawdown
+Gold 76, WTI 120, CORN 141, BROAD 71
+months all four did so: 1, three or more: 72

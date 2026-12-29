@@ -1,0 +1,21 @@
+[1] conjunto  calendario series obs mín/máx  corte  días al 11-16  peor día (compartido)
+  cm_etf       trading  40    133/ 1,684  2026-11-12    4 d  2026-02-02 (11)
+  cm_metal     trading  19    132/ 1,683  2026-11-11    5 d  2026-02-02 (13)
+  cm_metal_us  monthly   7    442/   442  2026-10-31   16 d  2008-10-31 (4)
+  cm_energy    trading  13  1,251/ 1,683  2026-11-11    5 d  2022-03-02 (4)
+  cm_energy_us trading   7  5,134/ 5,246  2026-11-11    5 d  2020-04-21 (3)
+  cm_grain     trading   3  1,684/ 1,684  2026-11-12    4 d  2022-07-06 (2)
+  cm_grain_us  monthly   7    441/   441  2026-09-30   47 d  1996-10-31 (2)
+  cm_fx        trading  13    732/ 1,684  2026-11-12    4 d  2022-11-11 (5)
+  cm_fx_us     trading  19  5,227/14,011  2026-11-06   10 d  2009-03-19 (3)
+[2] 7 series EIA: días con algún valor 5337, calendario común 5246, descartados (menos de 4 series) 91
+  WTI          fuente  5241  en calendario  5246  público  5246  perdidos   5  arrastrados  10
+  Brent        fuente  5278  en calendario  5246  público  5246  perdidos  76  arrastrados  44
+  HenryHub     fuente  5264  en calendario  5246  público  5246  perdidos  30  arrastrados  12
+  GulfGasoline fuente  5242  en calendario  5246  público  5246  perdidos   0  arrastrados   4
+  NYHDiesel    fuente  5134  en calendario  5134  público  5134  perdidos   2  arrastrados   2
+  GulfJet      fuente  5245  en calendario  5246  público  5246  perdidos   1  arrastrados   2
+  Propane      fuente  5237  en calendario  5246  público  5246  perdidos   8  arrastrados  17
+  Valores de 0 o menos en la fuente WTI: 2020-04-20
+[3] ECOS won/dólar 1690 filas, días sin negociación de ETF 6, filas conservadas 1684, público 1684
+  descartados: 2026-07-17, 2026-08-17, 2026-09-24, 2026-09-25, 2026-10-05, 2026-10-09

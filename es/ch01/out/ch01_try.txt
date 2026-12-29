@@ -1,0 +1,14 @@
+[1] Hash del registro (primeros 16 caracteres)
+  04bb9721e2b3ac15  mismo contenido=True   registro original (objetivo 0.09)
+  6f19aa960387ab9a  mismo contenido=False  objetivo cambiado a 0.10
+  3430039f985f5e7d  mismo contenido=True   orden de claves cambiado
+  d669afe4951ea1ef  mismo contenido=True   fines de línea CRLF
+[2] Estado de la evaluación (al 2026-12-11 )
+  datos diarios:    obs 20 / necesarias 504 -> evaluación pendiente
+  datos mensuales:  obs 0 / necesarias 24 -> evaluación pendiente
+  a los datos diarios les faltan 484 días hábiles para quedar 'vencida'
+[3] estudios  1, probabilidad de que al menos uno pase por azar 0.050
+[3] estudios  3, probabilidad de que al menos uno pase por azar 0.143
+[3] estudios  9, probabilidad de que al menos uno pase por azar 0.370
+[3] estudios 27, probabilidad de que al menos uno pase por azar 0.750
+[4] Control de precios: ['bad.json:close', 'lab.json:WTI: el primer valor 97.0 no es 100']

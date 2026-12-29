@@ -1,0 +1,18 @@
+dos días        1x      2x     -1x     -2x
++10%, -10%     -1.0%   -4.0%   -1.0%   -4.0%
++10%, +10%     21.0%   44.0%  -19.0%  -36.0%
+-10%, -10%    -19.0%  -36.0%   21.0%   44.0%
+
+estructura    vol. an.  caída máx total 4 años
+1x              9.9%     -9.2%     52.6%
+2x apalanc.    19.8%    -17.6%    123.9%
+-1x inverso     9.9%    -37.0%    -37.0%
+-2x inverso    19.8%    -61.8%    -61.8%
+
+Múltiplo de 1x: volatilidad / caída máxima / total a 4 años
+  L= 2: 2.00 / 1.92 / +2.36
+  L=-1: 1.00 / 4.03 / -0.70
+  L=-2: 2.00 / 6.74 / -1.18
+  L= 2: estimación por múltiplo simple +105.2%, real +123.9%
+  L=-1: estimación por múltiplo simple -52.6%, real -37.0%
+  L=-2: estimación por múltiplo simple -105.2%, real -61.8%

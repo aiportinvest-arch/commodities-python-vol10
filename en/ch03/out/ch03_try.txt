@@ -1,0 +1,15 @@
+[1] ECOS 6 days -> 3 days, dropped: 2026-02-16, 2026-02-17, 2026-02-18
+[2] date        series with value  calendar    WTI    GAS   PROP
+  2026-03-02      2              yes  100.0  100.0      -
+  2026-03-03      1              no       -      -      -
+  2026-03-04      2              yes  100.0  106.5  100.0
+  2026-03-05      2              yes   99.1  104.8  100.0
+  2026-03-06      3              yes  100.2  109.7  102.8
+[3] Simple returns after dropping values of 0 or less
+  2020-04-17 -> 2020-04-21  -50.0%
+  2020-04-21 -> 2020-04-22  +53.0%
+  if not dropped: -125%, -300%, +53%
+[4] Monthly dating: 2024-02-29, 2025-12-31
+[5] last days A=12-11, B=12-09, C=11-28 -> as of 2026-12-09
+  C ends before the as-of date, so its last 11 days carry the previous value (zero return)
+[6] annualized vol: monthly returns 15.1%, spread to days 13.0%, share of zero days 96%

@@ -1,0 +1,22 @@
+slot             vol  corr weight | portfolio vol  risk share
+none (baseline)  15%   0.2     0% |        12.00%       0.0%
+gold-like        15%   0.2     5% |        11.57%       1.7%
+gold-like        15%   0.2    10% |        11.20%       4.4%
+oil-like         60%   0.3     5% |        12.63%      12.1%
+oil-like         60%   0.3    10% |        13.84%      28.9%
+oil-like         60%   0.0     5% |        11.79%       6.5%
+oil-like         60%   0.6     5% |        13.42%      16.4%
+medium vol       30%   0.3     5% |        11.94%       5.2%
+gold-like        15%   0.3     5% |        11.65%       2.3%
+gold-like        15%  -0.2     5% |        11.27%      -0.9%
+
+Weight giving a 5% risk share (oil-like, 60%, corr 0.3): bisection
+weight 2.49% -> risk share 5.00%
+
+Volatility-target screen defaults (target 12%, asset volatility 28%)
+largest weight 26.7%, without the asset 10.1%, risk share there 50%
+  asset weight   0%  portfolio vol 10.1%  risk share   0%
+  asset weight   3%  portfolio vol 10.1%  risk share   3%
+  asset weight   5%  portfolio vol 10.1%  risk share   6%
+  asset weight  10%  portfolio vol 10.3%  risk share  15%
+  asset weight  20%  portfolio vol 11.1%  risk share  36%

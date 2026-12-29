@@ -1,0 +1,11 @@
+[Metales de Corea, valores por defecto] pesos: GOLD 3.0%, GOLD100 1.5%, KODEXGoldAct 0.5%
+volatility: 28.2%, 28.5%, 29.9%, 16.0%, 6.0%
+peso ETF 5.0%, volatilidad de la cartera 9.9%, riesgo de ETF 6%, estrés KRW -631,300
+partes del riesgo: 4%, 2%, 1%, 86%, 8%
+node engine.js: volatilidad 0.098636, Python 0.098636, mayor diferencia de riesgo 1.1e-16
+
+[Tope de casilla vs riesgo] solo GOLD (metales de Corea), resto por defecto
+GOLD  1.9%: volatilidad 9.83%, parte del riesgo de GOLD  1.9%
+GOLD  5.0%: volatilidad 9.86%, parte del riesgo de GOLD  6.1%
+GOLD  7.6%: volatilidad 9.94%, parte del riesgo de GOLD 10.5%
+GOLD 15.0%: volatilidad 10.43%, parte del riesgo de GOLD 26.1%

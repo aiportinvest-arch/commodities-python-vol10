@@ -1,0 +1,16 @@
+etiquetas 395 meses, ahora stormy_down (guardado stormy_down)
+régimen       parte   meses   vol. an.  | ¿igual al guardado?
+calm_down      7.3%     29       4.9% | igual
+calm_up        8.4%     33       7.3% | igual
+normal_down   15.4%     61       8.8% | igual
+normal_up     29.4%    116       9.4% | igual
+stormy_down   11.6%     46      13.4% | igual
+stormy_up     27.8%    110      15.9% | igual
+
+series en regime_outlook.json: 0 (se omite con observaciones 442 < 600)
+
+Oro, ventanas de tenencia (nominal, sin costos, terminan a más tardar en dic. 2023)
+plazo vent. pierden    10%  mediana  90%   peor  mejor
+10a    288      15%  -1.1%   4.5%  16.6%  -3.6%  20.5%
+ 5a    348      33%  -5.7%   5.7%  19.9%  -8.3%  24.3%
+ventanas de 10 años sin solaparse: 3.4

@@ -1,0 +1,31 @@
+[1] Sealed registries: hash (16), matches book, EOL, H1 target, target/0.6
+  cm_etf        81b8930132a4a0bb same CRLF  target 0.09  median ~0.15  (as LF 9bed6b699275fa46)
+  cm_metal      802c8717091e424c same CRLF  target 0.07  median ~0.12  (as LF 5ca548a1b2c6ab89)
+  cm_metal_us   31fda77ba2a41153 same LF  target 0.06  median ~0.10  (as LF 31fda77ba2a41153)
+  cm_energy     315bba361a55a17e same CRLF  target 0.24  median ~0.40  (as LF 8747e846f42c0f18)
+  cm_energy_us  e78c26a8ac0b3ca5 same LF  target 0.20  median ~0.33  (as LF e78c26a8ac0b3ca5)
+  cm_grain      05ad8e65fe9ec66b same CRLF  target 0.16  median ~0.27  (as LF 301b632cdb31e997)
+  cm_grain_us   b74f05992866cf25 same LF  target 0.09  median ~0.15  (as LF b74f05992866cf25)
+  cm_fx         d3b01d80f2c14ba0 same CRLF  target 0.05  median ~0.08  (as LF 3f9dd2035634f828)
+  cm_fx_us      7fb46e0caa12290f same CRLF  target 0.03  median ~0.05  (as LF 412d8f504d092e1e)
+  studies 27, at least one chance pass 0.750
+[2] Public prereg.json: is its registry copy equal to the sealed file, status
+  cm_etf        equal=True  as of 2026-11-12  obs after reg. 0  evaluation pending
+  cm_metal      equal=True  as of 2026-11-11  obs after reg. 0  evaluation pending
+  cm_metal_us   equal=True  as of 2026-10-31  obs after reg. 0  evaluation pending
+  cm_energy     equal=True  as of 2026-11-11  obs after reg. 0  evaluation pending
+  cm_energy_us  equal=True  as of 2026-11-11  obs after reg. 0  evaluation pending
+  cm_grain      equal=True  as of 2026-11-12  obs after reg. 0  evaluation pending
+  cm_grain_us   equal=True  as of 2026-09-30  obs after reg. 0  evaluation pending
+  cm_fx         equal=True  as of 2026-11-12  obs after reg. 0  evaluation pending
+  cm_fx_us      equal=True  as of 2026-11-06  obs after reg. 0  evaluation pending
+[3] No-price check (same key list as build.py)
+  cm_etf        files 16  banned keys 0  index series 20  first not 100: 0  price_mode=index
+  cm_metal      files 16  banned keys 0  index series 20  first not 100: 0  price_mode=index
+  cm_metal_us   files 16  banned keys 0  index series 14  first not 100: 0  price_mode=index
+  cm_energy     files 16  banned keys 0  index series 20  first not 100: 0  price_mode=index
+  cm_energy_us  files 16  banned keys 0  index series 14  first not 100: 0  price_mode=index
+  cm_grain      files 16  banned keys 0  index series  6  first not 100: 0  price_mode=index
+  cm_grain_us   files 17  banned keys 0  index series 14  first not 100: 0  price_mode=index
+  cm_fx         files 16  banned keys 0  index series 20  first not 100: 0  price_mode=index
+  cm_fx_us      files 16  banned keys 0  index series 20  first not 100: 0  price_mode=index

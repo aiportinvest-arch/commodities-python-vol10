@@ -1,0 +1,25 @@
+Partícula coreana de tema: precio del oro -> eun, ETF de futuros de oro -> neun, WTI -> neun, maíz -> neun
+
+[cm_metal_us] calendario monthly, 7 series
+  El precio del oro está en un régimen Tormentoso, en baja; 1 de 7 series están más de un 50% por debajo de su máximo y las series se mueven juntas con una correlación media de 0.57.
+  Volatilidad de el precio del oro (12 meses, anualizada): 20% (1 año: 15%)
+  Régimen de el precio del oro este mes: Tormentoso, en baja, durante 2 semanas
+  Nombres de columnas de rendimiento: 1 mes / 6 meses / 12 meses / 1 año
+
+[cm_energy_us] calendario trading, 7 series
+  El petróleo WTI está en un régimen Tormentoso, en baja; 1 de 7 series están más de un 50% por debajo de su máximo y las series se mueven juntas con una correlación media de 0.27.
+  Volatilidad del petróleo WTI (63 días de negociación, anualizada): 62% (1 año: 60%)
+  Régimen del petróleo WTI esta semana: Tormentoso, en baja, durante 1 semanas
+  Nombres de columnas de rendimiento: 5 días de negociación / 21 días de negociación / 63 días de negociación / 1 año
+
+[cm_etf] calendario trading, 40 series
+  El ETF de futuros de oro está en un régimen Tormentoso, en baja; 8 de 40 series están más de un 50% por debajo de su máximo y las series se mueven juntas con una correlación media de 0.58.
+  Volatilidad del ETF de futuros de oro (63 días de negociación, anualizada): 22% (1 año: 32%)
+  Régimen del ETF de futuros de oro esta semana: Tormentoso, en baja, durante 11 semanas
+  Nombres de columnas de rendimiento: 5 días de negociación / 21 días de negociación / 63 días de negociación / 1 año
+
+[cm_fx] calendario trading, 13 series
+  El tipo won-dólar está en un régimen Normal, en baja; 0 de 13 series están más de un 50% por debajo de su máximo y las series se mueven juntas con una correlación media de -0.06.
+  Volatilidad del tipo won-dólar (63 días de negociación, anualizada): 8% (1 año: 10%)
+  Régimen del tipo won-dólar esta semana: Normal, en baja, durante 12 semanas
+  Nombres de columnas de rendimiento: 5 días de negociación / 21 días de negociación / 63 días de negociación / 1 año

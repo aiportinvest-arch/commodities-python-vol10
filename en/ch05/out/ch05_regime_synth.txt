@@ -1,0 +1,15 @@
+labeled months 374 / 420, first label 1993-11
+regime          share  months  annualized vol in those months
+calm_down       20.1%     75         5.9%
+calm_up         25.4%     95         6.0%
+normal_down      3.2%     12        10.1%
+normal_up       24.3%     91         9.0%
+stormy_down     10.7%     40        19.1%
+stormy_up       16.3%     61        18.7%
+
+Months whose vol band changes with full-history thirds: 51 (14%)
+
+calendar        ann    rv    mo    ma   ma2 slope  warm
+default(365)  365    30    30   200    50    20   220
+trading       252    21    21   200    50    20   220
+monthly        12     6     1    12     3     3    14

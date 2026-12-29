@@ -1,0 +1,9 @@
+Archivos del lado del código: 422 | {'data': 261, 'i18n': 67, 'app': 55, 'app/reel': 34, 'engine': 5}
+Práctica: iguales 421 | cambiados ['data/cm_etf/risk.json'] | nuevos 0 | quitados 0
+
+Manifiesto del armado: built_utc 20261119_211535 | data_asof 2026-11-12
+  textos faltantes 0 | términos prohibidos 0 | fugas de clave de precio 0 | archivos 508
+  idénticos byte a byte 188 | {'data': 145, 'i18n': 30, 'app/reel': 11, 'engine': 2}
+  mismo nombre, distinto contenido 20 | {'app/reel': 16, 'app': 4}
+  solo en el paquete 300 | {'es': 92, 'ko': 92, 'etf': 23, 'energy': 19, 'fx': 19}
+  de ellos, distintos en data/: 0

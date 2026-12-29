@@ -1,0 +1,21 @@
+Ranking de volatilidad por ventana (mayor primero, anualizada)
+   21 días: CORN 33% > COPPER 26% > SILVER 22% > WTI 21% > GOLD 14%
+   63 días: WTI 69% > CORN 30% > SILVER 22% > COPPER 22% > GOLD 15%
+  252 días: WTI 48% > CORN 27% > SILVER 23% > COPPER 21% > GOLD 16%
+  NEW, volatilidad de 252 días: None
+
+Matriz de correlación de 63 días (tres primeras filas, mín. obs 50)
+        GOLD  SILVER  COPPER   WTI  CORN  NEW
+GOLD    1.00    0.63    0.30  0.12  0.18  NaN
+SILVER  0.63    1.00    0.47  0.15  0.00  NaN
+COPPER  0.30    0.47    1.00 -0.21 -0.04  NaN
+
+Matriz de correlación de 252 días (tres primeras filas, mín. obs 201)
+        GOLD  SILVER  COPPER   WTI  CORN  NEW
+GOLD    1.00    0.60    0.31  0.01  0.05  NaN
+SILVER  0.60    1.00    0.42  0.04  0.03  NaN
+COPPER  0.31    0.42    1.00 -0.13 -0.07  NaN
+GOLD-SILVER: 63d 0.63, 252d 0.60
+GOLD-COPPER: 63d 0.30, 252d 0.31
+
+Puntos de la curva bajo el agua de WTI 120, peor semana -51.5%

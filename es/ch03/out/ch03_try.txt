@@ -1,0 +1,15 @@
+[1] ECOS 6 días -> 3 días, descartados: 2026-02-16, 2026-02-17, 2026-02-18
+[2] fecha       series con valor  calendario    WTI    GAS   PROP
+  2026-03-02      2             sí   100.0  100.0      -
+  2026-03-03      1             no       -      -      -
+  2026-03-04      2             sí   100.0  106.5  100.0
+  2026-03-05      2             sí    99.1  104.8  100.0
+  2026-03-06      3             sí   100.2  109.7  102.8
+[3] Rendimientos simples tras quitar los valores de 0 o menos
+  2020-04-17 -> 2020-04-21  -50.0%
+  2020-04-21 -> 2020-04-22  +53.0%
+  si no se quitan: -125%, -300%, +53%
+[4] Fechado mensual: 2024-02-29, 2025-12-31
+[5] últimos días A=12-11, B=12-09, C=11-28 -> corte 2026-12-09
+  C termina antes del corte, así que sus últimos 11 días arrastran el valor anterior (rendimiento cero)
+[6] vol. anualizada: rendimientos mensuales 15.1%, repartido en días 13.0%, proporción de días en cero 96%

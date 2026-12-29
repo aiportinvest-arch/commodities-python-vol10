@@ -1,0 +1,25 @@
+Korean topic particle: gold price -> eun, gold futures ETF -> neun, WTI -> neun, corn -> neun
+
+[cm_metal_us] calendar monthly, 7 series
+  The gold price is in a Stormy, falling regime; 1 of 7 series sit more than 50% below their peak, and the series move together at an average correlation of 0.57.
+  the gold price volatility (12 months, annualized): 20% (1-year: 15%)
+  Regime of the gold price this month: Stormy, falling, for 2 weeks
+  Return column names: 1 month / 6 months / 12 months / 1 year
+
+[cm_energy_us] calendar trading, 7 series
+  WTI crude oil is in a Stormy, falling regime; 1 of 7 series sit more than 50% below their peak, and the series move together at an average correlation of 0.27.
+  Volatility of WTI crude oil (63 trading days, annualized): 62% (1-year: 60%)
+  Regime of WTI crude oil this week: Stormy, falling, for 1 weeks
+  Return column names: 5 trading days / 21 trading days / 63 trading days / 1 year
+
+[cm_etf] calendar trading, 40 series
+  The gold futures ETF is in a Stormy, falling regime; 8 of 40 series sit more than 50% below their peak, and the series move together at an average correlation of 0.58.
+  Volatility of the gold futures ETF (63 trading days, annualized): 22% (1-year: 32%)
+  Regime of the gold futures ETF this week: Stormy, falling, for 11 weeks
+  Return column names: 5 trading days / 21 trading days / 63 trading days / 1 year
+
+[cm_fx] calendar trading, 13 series
+  The won-dollar rate is in a Normal, falling regime; 0 of 13 series sit more than 50% below their peak, and the series move together at an average correlation of -0.06.
+  Volatility of the won-dollar rate (63 trading days, annualized): 8% (1-year: 10%)
+  Regime of the won-dollar rate this week: Normal, falling, for 12 weeks
+  Return column names: 5 trading days / 21 trading days / 63 trading days / 1 year

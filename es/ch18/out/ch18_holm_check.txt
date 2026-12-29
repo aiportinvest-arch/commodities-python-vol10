@@ -1,0 +1,16 @@
+[1] cm_metal_us Gold: 12 pruebas (0 vacías), p cruda<0.05: 2, tras el ajuste: 0
+    ene    p=0.026 -> Holm 0.312
+    feb    p=0.125 -> Holm 1.000
+    mar    p=0.149 -> Holm 1.000
+    jun    p=0.048 -> Holm 0.528
+    igual que engine2.holm ejecutado con node: True
+    campo del método, última parte: no multiple-testing correction applied
+[2] cm_etf KODEXGoldF: 5 pruebas (14 vacías), p cruda<0.05: 0, tras el ajuste: 0
+    vie    p=0.152 -> Holm 0.760
+    igual que engine2.holm ejecutado con node: True
+    campo del método, última parte: no multiple-testing correction applied
+
+[3] Sintético: 27 estudios independientes sin efecto, 20,000 ensayos (semilla 7)
+    fórmula: 1 - 0.95^27 = 0.750; aprobados esperados 27 x 0.05 = 1.35
+    simulado: al menos uno 0.747, media 1.34
+    uno o más tras Holm: 0.050

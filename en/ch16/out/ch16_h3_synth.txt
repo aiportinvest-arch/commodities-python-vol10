@@ -1,0 +1,9 @@
+One trial (5 series, 1,500 days, common factor stronger in storms)
+  calm    weeks  81  corr 0.22
+  normal  weeks  75  corr 0.51
+  stormy  weeks  82  corr 0.64
+  10+ weeks per class: True  ->  verdict: success
+
+Share of successes over 100 runs (only the seed changes)
+  effect (0.8 in storms)         success 100.0%
+  no effect (always 0.6)         success 66.0%

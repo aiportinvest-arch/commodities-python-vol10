@@ -1,0 +1,16 @@
+labels 395 months, now stormy_down (stored stormy_down)
+regime        share  months  ann. vol  | equal to stored?
+calm_down      7.3%     29       4.9% | same
+calm_up        8.4%     33       7.3% | same
+normal_down   15.4%     61       8.8% | same
+normal_up     29.4%    116       9.4% | same
+stormy_down   11.6%     46      13.4% | same
+stormy_up     27.8%    110      15.9% | same
+
+regime_outlook.json series count 0 (skipped when observations 442 < 600)
+
+Gold, holding windows (nominal, no costs, ending by Dec 2023)
+span  windows  share down  10%   median   90%    worst   best
+10y    288      15%  -1.1%   4.5%  16.6%  -3.6%  20.5%
+ 5y    348      33%  -5.7%   5.7%  19.9%  -8.3%  24.3%
+non-overlapping 10-year windows: 3.4

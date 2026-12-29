@@ -1,0 +1,21 @@
+[1] set  calendar  series  obs min/max  as of  days to 11-16  worst day (shared)
+  cm_etf       trading  40    133/ 1,684  2026-11-12    4 d  2026-02-02 (11)
+  cm_metal     trading  19    132/ 1,683  2026-11-11    5 d  2026-02-02 (13)
+  cm_metal_us  monthly   7    442/   442  2026-10-31   16 d  2008-10-31 (4)
+  cm_energy    trading  13  1,251/ 1,683  2026-11-11    5 d  2022-03-02 (4)
+  cm_energy_us trading   7  5,134/ 5,246  2026-11-11    5 d  2020-04-21 (3)
+  cm_grain     trading   3  1,684/ 1,684  2026-11-12    4 d  2022-07-06 (2)
+  cm_grain_us  monthly   7    441/   441  2026-09-30   47 d  1996-10-31 (2)
+  cm_fx        trading  13    732/ 1,684  2026-11-12    4 d  2022-11-11 (5)
+  cm_fx_us     trading  19  5,227/14,011  2026-11-06   10 d  2009-03-19 (3)
+[2] EIA 7 series: days with any value 5337, common calendar 5246, dropped (under 4 series) 91
+  WTI          source  5241  on calendar  5246  public  5246  lost   5  filled forward  10
+  Brent        source  5278  on calendar  5246  public  5246  lost  76  filled forward  44
+  HenryHub     source  5264  on calendar  5246  public  5246  lost  30  filled forward  12
+  GulfGasoline source  5242  on calendar  5246  public  5246  lost   0  filled forward   4
+  NYHDiesel    source  5134  on calendar  5134  public  5134  lost   2  filled forward   2
+  GulfJet      source  5245  on calendar  5246  public  5246  lost   1  filled forward   2
+  Propane      source  5237  on calendar  5246  public  5246  lost   8  filled forward  17
+  Values of 0 or less in WTI source: 2020-04-20
+[3] ECOS won/dollar 1690 rows, days with no ETF trading 6, rows kept 1684, public 1684
+  dropped: 2026-07-17, 2026-08-17, 2026-09-24, 2026-09-25, 2026-10-05, 2026-10-09

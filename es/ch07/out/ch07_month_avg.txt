@@ -1,0 +1,6 @@
+serie     caída-d  caída-men  vol-diaria  vol-mens.  bajo agua(meses)
+Oro sint  -45.9%    -42.4%    16.0%      13.6%  144
+Plata sin  -84.1%    -82.3%    27.8%      22.3%  169
+
+corr. de rend. del promedio mensual (oro, plata): 0.79
+alza necesaria para recuperar: -21% -> +27%, -39% -> +64%, -67% -> +203%, -84% -> +525%

@@ -1,0 +1,70 @@
+
+[cm_energy_us] reference WTI, current stormy,down
+  regime        share    vol    avg-corr
+  calm,down   10.9%   25.6%     0.40
+  calm,up     22.6%   22.7%     0.39
+  norm,down   12.0%   35.8%     0.45
+  norm,up     13.0%   32.5%     0.48
+  stormy,down  21.9%   80.4%     0.45
+  stormy,up   19.7%   46.9%     0.50
+  avg-corr range 0.39 ~ 0.50
+
+[cm_metal_us] reference Gold, current stormy,down
+  regime        share    vol    avg-corr
+  calm,down    7.3%    4.9%     0.36
+  calm,up      8.3%    7.3%     0.40
+  norm,down   15.4%    8.8%     0.39
+  norm,up     29.4%    9.4%     0.44
+  stormy,down  11.7%   13.4%     0.41
+  stormy,up   27.9%   15.9%     0.47
+  avg-corr range 0.36 ~ 0.47
+
+[cm_grain_us] reference CORN, current calm,up
+  regime        share    vol    avg-corr
+  calm,down   15.0%   11.2%     0.11
+  calm,up     11.9%   12.3%     0.13
+  norm,down   12.9%   14.2%     0.18
+  norm,up     18.5%   13.4%     0.19
+  stormy,down  23.6%   21.8%     0.26
+  stormy,up   18.0%   19.9%     0.24
+  avg-corr range 0.11 ~ 0.26
+
+[cm_fx_us] reference BROAD, current calm,up
+  regime        share    vol    avg-corr
+  calm,down   13.9%    3.5%     0.44
+  calm,up     16.7%    3.5%     0.40
+  norm,down   17.4%    4.8%     0.50
+  norm,up     18.9%    5.0%     0.47
+  stormy,down  13.5%    5.9%     0.47
+  stormy,up   19.6%    8.0%     0.50
+  avg-corr range 0.40 ~ 0.50
+
+[cm_metal] reference GOLD, current stormy,down
+  regime        share    vol    avg-corr
+  calm,down    5.8%   12.4%     0.82
+  calm,up     28.5%    8.9%     0.81
+  norm,down    0.2%   21.6%     0.80
+  norm,up     23.4%   13.4%     0.82
+  stormy,down   7.4%   22.6%     0.94
+  stormy,up   34.7%   27.0%     0.84
+  avg-corr range 0.80 ~ 0.94
+
+[cm_metal_us] named months 395, unnamed 47
+  regime      runs  mean(months)  longest
+  calm,down     8        3.6     6
+  calm,up      10        3.3     7
+  norm,down    20        3.0    17
+  norm,up      19        6.1    20
+  stormy,down   15        3.1    11
+  stormy,up    16        6.9    32
+  overall mean run 4.5 months, same label as last month 78%
+
+[cm_grain_us] named months 394, unnamed 47
+  regime      runs  mean(months)  longest
+  calm,down    13        4.5     9
+  calm,up      11        4.3    11
+  norm,down    21        2.4     8
+  norm,up      22        3.3    11
+  stormy,down   14        6.6    21
+  stormy,up    17        4.2    13
+  overall mean run 4.0 months, same label as last month 75%

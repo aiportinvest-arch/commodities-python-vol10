@@ -1,0 +1,11 @@
+[KR metals, default inputs] weights: GOLD 3.0%, GOLD100 1.5%, KODEXGoldAct 0.5%
+volatility: 28.2%, 28.5%, 29.9%, 16.0%, 6.0%
+ETF weight 5.0%, portfolio volatility 9.9%, ETF risk share 6%, stress KRW -631,300
+risk shares: 4%, 2%, 1%, 86%, 8%
+node engine.js: volatility 0.098636, Python 0.098636, largest risk-share gap 1.1e-16
+
+[Slot cap vs risk share] Korea metals GOLD alone, other inputs default
+GOLD  1.9%: portfolio volatility 9.83%, GOLD risk share  1.9%
+GOLD  5.0%: portfolio volatility 9.86%, GOLD risk share  6.1%
+GOLD  7.6%: portfolio volatility 9.94%, GOLD risk share 10.5%
+GOLD 15.0%: portfolio volatility 10.43%, GOLD risk share 26.1%

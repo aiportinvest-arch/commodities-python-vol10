@@ -1,0 +1,27 @@
+[Caída más profunda] pico -> fondo -> recuperación
+Gold   -39.3%  2011-09-30 -> 2015-12-31 -> 2020-07-31
+WTI    -93.9%  2008-07-03 -> 2020-04-21 -> None
+CORN   -65.7%  1996-07-31 -> 2000-08-31 -> 2008-02-29
+BROAD  -19.4%  2009-03-03 -> 2011-07-26 -> 2015-03-04
+
+248 meses comunes (2006-02 a 2026-09)
+
+Límite completo (3% cada una): weights Gold 7.6%, WTI 3.2%, CORN 4.6%, BROAD 15.5%
+  peor supuesto (todas en su caída máxima a la vez): -12.00%
+  comprar y mantener: caída máxima mensual -12.71% (2015-12)
+  reponer cada mes: caída máxima mensual -5.31% (2015-12)
+
+Dividido en cuatro (0.75% cada una): weights Gold 1.9%, WTI 0.8%, CORN 1.1%, BROAD 3.9%
+  peor supuesto (todas en su caída máxima a la vez): -3.00%
+  comprar y mantener: caída máxima mensual -3.80% (2015-12)
+  reponer cada mes: caída máxima mensual -1.35% (2015-12)
+
+[Caída máxima con datos mensuales] frente al valor diario
+Gold   mensual -39.3%  diario/tabla de riesgos -39.3%
+WTI    mensual -86.3%  diario/tabla de riesgos -93.9%
+CORN   mensual -59.1%  diario/tabla de riesgos -65.7%
+BROAD  mensual -18.4%  diario/tabla de riesgos -19.4%
+
+[¿Hondas a la vez?] meses en que cada serie pasó de la mitad de su caída
+Gold 76, WTI 120, CORN 141, BROAD 71
+meses con las cuatro: 1, tres o más: 72

@@ -1,0 +1,18 @@
+[1] corte 2026-10-31, 442 observaciones mensuales
+  serie    índice  cagr  vol36   MDD   VaR95  CVaR95  peor mes  curt | vs público
+  Gold       1001   6.5%  15.2%   -39%  -4.98%  -6.27% -11.7% 2006-06  1.3 | dif. máx. 0.0000
+  Silver     1096   6.7%  34.6%   -67%  -8.84% -12.84% -19.4% 2006-06  5.8 | dif. máx. 0.0000
+  Platinum    326   3.3%  29.9%   -63%  -7.98% -11.67% -25.3% 2008-10  5.2 | dif. máx. 0.0000
+  Copper      613   5.1%  13.9%   -65%  -7.98% -12.50% -29.5% 2008-10  3.7 | dif. máx. 0.0000
+  Aluminum    200   1.9%  16.8%   -57%  -7.04% -10.39% -19.5% 2008-12  1.1 | dif. máx. 0.0000
+  Nickel      219   2.2%  18.4%   -84% -11.04% -14.77% -31.8% 2008-10  2.2 | dif. máx. 0.0000
+  Zinc        294   3.0%  16.3%   -75% -10.05% -13.53% -25.0% 2008-10  1.5 | dif. máx. 0.0000
+  las siete series coinciden con los valores públicos a 4 decimales: True
+[2] Los 3 episodios de caída más profundos (pico = índice 100)
+  Gold     pico 2011-09=100  fondo 2015-12= 60.7  regresa 2020-07  bajo el pico 106 meses
+  Gold     pico 1990-02=100  fondo 1999-07= 61.4  regresa 2004-10  bajo el pico 176 meses
+  Gold     pico 2008-03=100  fondo 2008-11= 78.6  regresa 2009-09  bajo el pico 18 meses
+  Copper   pico 2008-04=100  fondo 2008-12= 35.4  regresa 2010-12  bajo el pico 32 meses
+  Copper   pico 1995-07=100  fondo 2001-10= 44.8  regresa 2004-11  bajo el pico 112 meses
+  Copper   pico 2011-02=100  fondo 2016-01= 45.3  regresa 2021-05  bajo el pico 123 meses
+[3] La mayor caída del oro en drawdowns.json público: 2011-09-30 2015-12-31 -0.3928 2020-07-31 al_fondo 51 recuperación 55 bajo_pico 106

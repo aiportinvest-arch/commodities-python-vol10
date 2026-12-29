@@ -1,0 +1,23 @@
+== 1. Periodo de diseño: recalculado vs prereg.json ==
+    obj. | mantener v c.m.| regla vol c.m. |  peso | Sharpe
+(un = final: igual al valor guardado en prereg.json; X: distinto)
+WTI  10% | 47.5% -93.9% | 11.0% -39.4% | 34.5% | 0.12/0.25 =
+WTI  15% | 47.5% -93.9% | 16.4% -54.4% | 51.2% | 0.12/0.25 =
+Gold 10% | 12.1% -39.3% | 10.4% -36.5% | 88.1% | 0.50/0.49 =
+Gold 15% | 12.1% -39.3% | 11.6% -39.7% | 96.7% | 0.49/0.49 =
+
+== 2. Objetivo registrado = round(0.6 x mediana de vol. de diseño, 2) ==
+WTI  vent 252 mediana 33.7% -> x0.6 20.20% -> 0.20 | sellado 0.20
+Gold vent  12 mediana 10.2% -> x0.6  6.13% -> 0.06 | sellado 0.06
+
+== 3. Registro de pantalla (prereg.json) vs registro sellado (sealed/) ==
+cm_energy     KODEXWTI      objetivo 0.24  igual
+cm_energy_us  WTI           objetivo 0.20  igual
+cm_etf        KODEXGoldF    objetivo 0.09  igual
+cm_fx         USDKRW        objetivo 0.05  igual
+cm_fx_us      BROAD         objetivo 0.03  igual
+cm_grain      KODEXGrains3F objetivo 0.16  igual
+cm_grain_us   CORN          objetivo 0.09  igual
+cm_metal      GOLD          objetivo 0.07  igual
+cm_metal_us   Gold          objetivo 0.06  igual
+grupos idénticos: 9 de 9

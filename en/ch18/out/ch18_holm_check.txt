@@ -1,0 +1,16 @@
+[1] cm_metal_us Gold: 12 tests (0 blank), raw p<0.05: 2, after adjustment: 0
+    Jan    p=0.026 -> Holm 0.312
+    Feb    p=0.125 -> Holm 1.000
+    Mar    p=0.149 -> Holm 1.000
+    Jun    p=0.048 -> Holm 0.528
+    same as engine2.holm run by node: True
+    method field, last part: no multiple-testing correction applied
+[2] cm_etf KODEXGoldF: 5 tests (14 blank), raw p<0.05: 0, after adjustment: 0
+    Fri    p=0.152 -> Holm 0.760
+    same as engine2.holm run by node: True
+    method field, last part: no multiple-testing correction applied
+
+[3] Synthetic: 27 independent studies with no effect, 20,000 runs (seed 7)
+    formula: 1 - 0.95^27 = 0.750; expected passes 27 x 0.05 = 1.35
+    simulated: at least one 0.747, mean passes 1.34
+    one or more after Holm: 0.050
